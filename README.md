@@ -1,4 +1,4 @@
-# Capoeira Songs — v0.2.0
+# Capoeira Songs — v0.3.0
 
 Carnet de roda web. Sous Windows, double-cliquer sur `Capoeira Songs.bat` depuis le clone du dépôt : Git met à jour main en avance rapide, démarre Node et ouvre le navigateur. Git et Node 20+ nécessaires. Le lanceur n'écrase pas les changements locaux. Sinon `npm run dev`, puis http://localhost:5173. `npm test` exécute les tests du modèle.
 
@@ -14,3 +14,7 @@ Recherche sans accents (raccourci /), filtres, pagination, favoris, flags par ch
 
 `src/catalog.js` catalogue bibliographique ; `src/model.js` modèle ; `src/storage.js` stockage ; `src/app.js` interface ; `src/style.css` design. `server.mjs` serveur local uniquement. Prochaines étapes : corpus de paroles autorisées, sources individuelles, traductions validées, audio et prononciation, comptes et groupes partagés, PWA puis mobile.
 
+
+## RODA. — v0.3.0
+
+Refonte sombre : navigation horizontale, répertoire en liste, recherche dans les titres, paroles et traductions, accès direct aux chants disponibles, lecteur roda. Neuf chants traditionnels avec des versions de pratique (certaines abrégées), traductions originales indicatives FR/EN/ES et Camugerê dans les douze langues cibles. Les références historiques restent intactes. Les paroles sont sourcées et identifiées comme traditionnelles dans les sources ; aucune piste audio ou arrangement reproduit. Validation par un mestre recommandée. La migration conserve les identifiants existants lorsque possible, et ajoute les chants manquants.

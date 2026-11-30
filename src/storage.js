@@ -1,5 +1,5 @@
 import {initialState,normalizeBackup} from './model.js';
-import {mergeCatalog} from './catalog.js';
+import {mergeCatalog} from './traditional.js';
 const KEY='capoeira-songs-v1';
 export function load(){try{const raw=localStorage.getItem(KEY);return mergeCatalog(raw?normalizeBackup(JSON.parse(raw)):initialState());}catch{return mergeCatalog(initialState());}}
 export function save(state){try{localStorage.setItem(KEY,JSON.stringify(state));return true;}catch{return false;}}

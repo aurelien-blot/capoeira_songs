@@ -4,7 +4,7 @@ title Capoeira Songs
 cd /d "%~dp0" || goto fail
 where git >nul 2>&1 || (echo Git is required. Install from https://git-scm.com/ & goto fail)
 where node >nul 2>&1 || (echo Node.js 20 or later is required. Install from https://nodejs.org/ & goto fail)
-node -e "process.exit(Number(process.versions.node.split('.')[0]) ^< 20 ? 1 : 0)" || goto fail
+node -e "process.exit(Number(process.versions.node.split('.')[0]) >= 20 ? 0 : 1)" || goto fail
 for /f "delims=" %%B in ('git branch --show-current') do set "BRANCH=%%B"
 if not "%BRANCH%"=="main" (echo Switch to main before running this launcher. & goto fail)
 echo Updating Capoeira Songs...

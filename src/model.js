@@ -1,5 +1,5 @@
 export const LANGUAGES={fr:'Français',en:'English',es:'Español',pt:'Português',de:'Deutsch',it:'Italiano',nl:'Nederlands',pl:'Polski',ja:'日本語',ko:'한국어',zh:'中文',ar:'العربية',ru:'Русский'};
-export const TYPES={ladainha:'Ladainha',corrido:'Corrido',quadra:'Quadra',chula:'Chula',other:'Autre'};
+export const TYPES={ladainha:'Ladainha',corrido:'Corrido',quadra:'Quadra',chula:'Chula',louvacao:'Louvação',other:'Autre'};
 export const FLAGS={learn:'À apprendre',review:'À revoir',known:'Maîtrisé'};
 export const SECTION_TYPES={verse:'Couplet',chorus:'Chœur',intro:'Introduction'};
 export const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);

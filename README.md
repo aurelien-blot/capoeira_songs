@@ -26,3 +26,11 @@ Les couplets et chœurs sont numérotés indépendamment ; les répétitions d'u
 ## v0.4.0
 
 Top 5 personnel du mois : notes de 1 à 5, une note par chanson et par mois local, modifiable et supprimable ; classement par note décroissante puis date. Aucun vote fictif. Les données sont locales et incluses dans les sauvegardes. Les titres sans paroles restent dans les données mais sont cachés du catalogue et les liens externes de lecture supprimés. Cinq versions de plus classées domaine public par leurs sources, soit 14 versions traditionnelles intégrées ; traductions indicatives FR/EN/ES. Une qualification juridique indépendante et une validation musicale restent à faire.
+
+## v0.5.0 — Brasil
+
+Palette verte, jaune et bleue, 41 chants traditionnels intégrés, dont 27 nouvelles versions. Le catalogue de références n’est plus chargé ni distribué en tant que catalogue actif ; les anciennes références associées à des favoris, groupes ou statuts restent invisibles afin de préserver les données locales. Les démonstrations ne sont plus chargées pour une installation neuve.
+
+### Attribution du lot Montpellier
+
+*Cancioneiro da Capoeira Angola*, Treinel Pierre (GCALV), association Salade Culturelle, 2e édition 2018 mise à jour avril 2020 : https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf. Licence du recueil : CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). Adaptations : retrait des appels de notes, segmentation, traductions originales indicatives. Le lot tiré de ce recueil est réservé à une utilisation non commerciale et au partage sous la même licence. Cette licence ne vaut pas autorisation pour d’éventuelles compositions de tiers : les chansons avec attribution contradictoire ont été écartées ; une vérification indépendante reste nécessaire avant publication commerciale. Les autres nouvelles chansons sont présentées comme domaine public par leur source individuelle. Aucune exhaustivité des traditions orales n’est revendiquée.

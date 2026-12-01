@@ -1,5 +1,4 @@
 // Traditional repertoire: sourced oral-tradition practice versions. No recording or arrangement copied.
-import {mergeCatalog as mergeReferences} from './catalog.js';
 export const TRADITIONAL = [
   {
     "id": "ref-paranaue",
@@ -1511,4 +1510,2274 @@ TRADITIONAL.push(...[
     "notes": "Version de la source ; le chant connaît de nombreuses variantes."
   }
 ]);
-export function mergeCatalog(state){const merged=mergeReferences(state);const byId=new Map(merged.songs.map(s=>[s.id,s]));for(const song of TRADITIONAL){const old=byId.get(song.id);if(!old||old.reference||old.traditional&&!old.editable){byId.set(song.id,structuredClone(song));}}return {...merged,songs:[...byId.values()]};}
+TRADITIONAL.push(...[
+  {
+    "id": "ref-e-verdade-meu-colega",
+    "title": "É verdade meu colega",
+    "type": "ladainha",
+    "tags": [
+      "Tradition orale",
+      "Philosophie",
+      "Angola"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "intro",
+        "text": "Iê!",
+        "translations": {
+          "fr": "Iê !",
+          "en": "Iê!",
+          "es": "¡Iê!"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "verse",
+        "text": "É verdade meu colega\nSua palavra valeu\nUma pedra deu na outra\nSeu coração deu no meu\nÉ verdade meu colega\nNossa vida é um colosso\nMais vale a nossa amizade\nDo que dinheiro no bolso\nCamará",
+        "translations": {
+          "fr": "C'est vrai, mon camarade\nTa parole a compté\nUne pierre a heurté l'autre\nTon cœur a rencontré le mien\nC'est vrai, mon camarade\nNotre vie est immense\nNotre amitié vaut davantage\nQue l'argent dans la poche\nCamarade",
+          "en": "It's true, my friend\nYour word meant something\nOne stone struck another\nYour heart met mine\nIt's true, my friend\nOur life is immense\nOur friendship is worth more\nThan money in our pockets\nComrade",
+          "es": "Es verdad, compañero\nTu palabra tuvo valor\nUna piedra chocó con otra\nTu corazón encontró el mío\nEs verdad, compañero\nNuestra vida es inmensa\nNuestra amistad vale más\nQue el dinero en el bolsillo\nCamarada"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, ladainhas p. 3",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "ladainhas p. 3",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-a-bananeira-caiu",
+    "title": "A bananeira caiu",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Nature"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Meu facão bateu embaixo",
+        "translations": {
+          "fr": "Mon coutelas a frappé à la base",
+          "en": "My machete struck at the base",
+          "es": "Mi machete golpeó por abajo"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "A bananeira caiu",
+        "translations": {
+          "fr": "Le bananier est tombé",
+          "en": "The banana plant fell",
+          "es": "El platanero cayó"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Meu facão bateu embaixo",
+        "translations": {
+          "fr": "Mon coutelas a frappé à la base",
+          "en": "My machete struck at the base",
+          "es": "Mi machete golpeó por abajo"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "A bananeira caiu",
+        "translations": {
+          "fr": "Le bananier est tombé",
+          "en": "The banana plant fell",
+          "es": "El platanero cayó"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Cai, cai bananeira",
+        "translations": {
+          "fr": "Tombe, tombe, bananier",
+          "en": "Fall, fall, banana plant",
+          "es": "Cae, cae, platanero"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "A bananeira caiu",
+        "translations": {
+          "fr": "Le bananier est tombé",
+          "en": "The banana plant fell",
+          "es": "El platanero cayó"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "Caiu bananeira",
+        "translations": {
+          "fr": "Le bananier est tombé",
+          "en": "The banana plant fell",
+          "es": "Cayó el platanero"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 8",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 8",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-a-cancela-bateu-esta-na-hora",
+    "title": "A cancela bateu, está na hora",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Adeus",
+      "Mer & voyages"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "A cancela bateu, está na hora\nEstá na hora de ir embora",
+        "translations": {
+          "fr": "La barrière a claqué, il est temps\nIl est temps de partir",
+          "en": "The gate slammed, it's time\nIt's time to leave",
+          "es": "La cancela golpeó, ya es hora\nEs hora de marcharse"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "A cancela bateu, está na hora",
+        "translations": {
+          "fr": "La barrière a claqué, il est temps",
+          "en": "The gate slammed, it's time",
+          "es": "La cancela golpeó, ya es hora"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Vamos embora pelo mundo fora",
+        "translations": {
+          "fr": "Partons à travers le monde",
+          "en": "Let's go out into the world",
+          "es": "Vámonos por el mundo"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "A cancela bateu, está na hora",
+        "translations": {
+          "fr": "La barrière a claqué, il est temps",
+          "en": "The gate slammed, it's time",
+          "es": "La cancela golpeó, ya es hora"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Vamos com Deus e com Nossa Senhora",
+        "translations": {
+          "fr": "Partons avec Dieu et Notre-Dame",
+          "en": "Let's go with God and Our Lady",
+          "es": "Vamos con Dios y Nuestra Señora"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 8",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 8",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Chant de départ."
+  },
+  {
+    "id": "ref-a-canoa-virou-marinheiro",
+    "title": "A canoa virou, marinheiro",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Mer & voyages"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "A canoa virou, marinheiro\nNo fundo do mar tem dinheiro",
+        "translations": {
+          "fr": "Le canot a chaviré, marin\nAu fond de la mer, il y a de l'argent",
+          "en": "The canoe capsized, sailor\nThere's money at the bottom of the sea",
+          "es": "La canoa volcó, marinero\nEn el fondo del mar hay dinero"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "A canoa virou, marinheiro",
+        "translations": {
+          "fr": "Le canot a chaviré, marin",
+          "en": "The canoe capsized, sailor",
+          "es": "La canoa volcó, marinero"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Mas no fundo do mar tem dinheiro",
+        "translations": {
+          "fr": "Mais au fond de la mer, il y a de l'argent",
+          "en": "But there's money at the bottom of the sea",
+          "es": "Pero en el fondo del mar hay dinero"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "A canoa virou, marinheiro",
+        "translations": {
+          "fr": "Le canot a chaviré, marin",
+          "en": "The canoe capsized, sailor",
+          "es": "La canoa volcó, marinero"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Mas se virou, deixa virar",
+        "translations": {
+          "fr": "Mais s'il a chaviré, laisse-le chavirer",
+          "en": "But if it capsized, let it turn over",
+          "es": "Pero si volcó, déjala volcar"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "A canoa virou, marinheiro",
+        "translations": {
+          "fr": "Le canot a chaviré, marin",
+          "en": "The canoe capsized, sailor",
+          "es": "La canoa volcó, marinero"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "Se não for essa semana",
+        "translations": {
+          "fr": "Si ce n'est pas cette semaine",
+          "en": "If it isn't this week",
+          "es": "Si no es esta semana"
+        }
+      },
+      {
+        "id": "p8",
+        "type": "chorus",
+        "text": "A canoa virou, marinheiro",
+        "translations": {
+          "fr": "Le canot a chaviré, marin",
+          "en": "The canoe capsized, sailor",
+          "es": "La canoa volcó, marinero"
+        }
+      },
+      {
+        "id": "p9",
+        "type": "verse",
+        "text": "Na outra que vem eu vou",
+        "translations": {
+          "fr": "Je partirai la semaine prochaine",
+          "en": "I'll go the following week",
+          "es": "Iré la semana que viene"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 8",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 8",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-a-onca-morreu-o-mato-e-meu",
+    "title": "A onça morreu, o mato é meu",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Nature"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "A onça morreu, o mato é meu\nO mato é meu, o mato é meu",
+        "translations": {
+          "fr": "Le jaguar est mort, la forêt est à moi\nLa forêt est à moi, la forêt est à moi",
+          "en": "The jaguar died, the woods are mine\nThe woods are mine, the woods are mine",
+          "es": "El jaguar murió, el monte es mío\nEl monte es mío, el monte es mío"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "A onça morreu, o mato é meu",
+        "translations": {
+          "fr": "Le jaguar est mort, la forêt est à moi",
+          "en": "The jaguar died, the woods are mine",
+          "es": "El jaguar murió, el monte es mío"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "O mato é meu, é meu, é meu",
+        "translations": {
+          "fr": "La forêt est à moi, à moi, à moi",
+          "en": "The woods are mine, mine, mine",
+          "es": "El monte es mío, mío, mío"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "A onça morreu, o mato é meu",
+        "translations": {
+          "fr": "Le jaguar est mort, la forêt est à moi",
+          "en": "The jaguar died, the woods are mine",
+          "es": "El jaguar murió, el monte es mío"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "O mato é meu, o mato é meu",
+        "translations": {
+          "fr": "La forêt est à moi, la forêt est à moi",
+          "en": "The woods are mine, the woods are mine",
+          "es": "El monte es mío, el monte es mío"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 8",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 8",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-a-mare-subiu-a-mare-desceu",
+    "title": "A maré subiu, a maré desceu",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Mer & voyages"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "A maré sobe",
+        "translations": {
+          "fr": "La marée monte",
+          "en": "The tide rises",
+          "es": "Sube la marea"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Sobe maré",
+        "translations": {
+          "fr": "Monte, marée",
+          "en": "Rise, tide",
+          "es": "Sube, marea"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "A maré desceu",
+        "translations": {
+          "fr": "La marée est descendue",
+          "en": "The tide went down",
+          "es": "Bajó la marea"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Desceu maré",
+        "translations": {
+          "fr": "La marée est descendue",
+          "en": "The tide went down",
+          "es": "Bajó la marea"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Ô de maré, de maré",
+        "translations": {
+          "fr": "Ô marée, marée",
+          "en": "Oh tide, tide",
+          "es": "Oh marea, marea"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "(Eu) Vou pra Ilha de Maré",
+        "translations": {
+          "fr": "Je vais à l'île de Maré",
+          "en": "I'm going to Maré Island",
+          "es": "Voy a la isla de Maré"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "É de maré, de maré",
+        "translations": {
+          "fr": "C'est de la marée, de la marée",
+          "en": "It's of the tide, of the tide",
+          "es": "Es de la marea, de la marea"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 9",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 9",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-acorda-vem-ver",
+    "title": "Acorda vem ver",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Angola",
+      "Roda & jeu"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Acorda vem ver\nEsse jogo de angola vem ver",
+        "translations": {
+          "fr": "Réveille-toi, viens voir\nViens voir ce jeu d'Angola",
+          "en": "Wake up, come and see\nCome see this Angola game",
+          "es": "Despierta, ven a ver\nVen a ver este juego de Angola"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Acorda vem ver",
+        "translations": {
+          "fr": "Réveille-toi, viens voir",
+          "en": "Wake up, come and see",
+          "es": "Despierta, ven a ver"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Ver angoleiros vem ver",
+        "translations": {
+          "fr": "Viens voir les angoleiros",
+          "en": "Come see the angoleiros",
+          "es": "Ven a ver a los angoleiros"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 9",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 9",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-adereco-aninha",
+    "title": "Aderecô Aninha",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Adeus"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Aderecô Aninha\nVou-me embora, vou-me embora",
+        "translations": {
+          "fr": "Aderecô Aninha\nJe m'en vais, je m'en vais",
+          "en": "Aderecô Aninha\nI'm leaving, I'm leaving",
+          "es": "Aderecô Aninha\nMe voy, me voy"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Aderecô Aninha",
+        "translations": {
+          "fr": "Aderecô Aninha",
+          "en": "Aderecô Aninha",
+          "es": "Aderecô Aninha"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Vou-me embora, que (eu) já vou",
+        "translations": {
+          "fr": "Je m'en vais, car je pars maintenant",
+          "en": "I'm leaving, I'm going now",
+          "es": "Me voy, que ya me voy"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 10",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 10",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "L'expression du refrain est conservée, son sens n'étant pas établi avec certitude."
+  },
+  {
+    "id": "ref-adeus-corina-dao-dao",
+    "title": "Adeus Corina, dão dão",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Adeus"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Adeus Corina, dão dão\nVou-me embora, vou-me embora",
+        "translations": {
+          "fr": "Adieu Corina, dão dão\nJe m'en vais, je m'en vais",
+          "en": "Farewell Corina, dão dão\nI'm leaving, I'm leaving",
+          "es": "Adiós Corina, dão dão\nMe voy, me voy"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Adeus Corina, dão dão",
+        "translations": {
+          "fr": "Adieu Corina, dão dão",
+          "en": "Farewell Corina, dão dão",
+          "es": "Adiós Corina, dão dão"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Como já disse que (eu) vou",
+        "translations": {
+          "fr": "Comme j'ai déjà dit que je partirais",
+          "en": "As I said I would",
+          "es": "Como ya dije que me voy"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Adeus Corina, dão dão",
+        "translations": {
+          "fr": "Adieu Corina, dão dão",
+          "en": "Farewell Corina, dão dão",
+          "es": "Adiós Corina, dão dão"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Dão, dão, dão, dão, dão, dão, dão",
+        "translations": {
+          "fr": "Dão, dão, dão, dão, dão, dão, dão",
+          "en": "Dão, dão, dão, dão, dão, dão, dão",
+          "es": "Dão, dão, dão, dão, dão, dão, dão"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 10",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 10",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-ai-ai-ai-ai-sao-bento-me-chama",
+    "title": "Ai ai ai ai — São Bento me chama",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "São Bento",
+      "Spiritualité"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Ai ai ai ai\nSão Bento me chama",
+        "translations": {
+          "fr": "Aïe aïe aïe aïe\nSaint Benoît m'appelle",
+          "en": "Oh oh oh oh\nSaint Benedict calls me",
+          "es": "Ay ay ay ay\nSan Benito me llama"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Ai ai ai ai",
+        "translations": {
+          "fr": "Aïe aïe aïe aïe",
+          "en": "Oh oh oh oh",
+          "es": "Ay ay ay ay"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Meu sinhô me chamou",
+        "translations": {
+          "fr": "Mon maître m'a appelé",
+          "en": "My master called me",
+          "es": "Mi señor me llamó"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Ai ai ai ai",
+        "translations": {
+          "fr": "Aïe aïe aïe aïe",
+          "en": "Oh oh oh oh",
+          "es": "Ay ay ay ay"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "São Bento está chamando",
+        "translations": {
+          "fr": "Saint Benoît est en train d'appeler",
+          "en": "Saint Benedict is calling",
+          "es": "San Benito está llamando"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "Ai ai ai ai",
+        "translations": {
+          "fr": "Aïe aïe aïe aïe",
+          "en": "Oh oh oh oh",
+          "es": "Ay ay ay ay"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "São Bento me quer",
+        "translations": {
+          "fr": "Saint Benoît me veut",
+          "en": "Saint Benedict wants me",
+          "es": "San Benito me quiere"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 11",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 11",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Sinhô est une forme historique de senhor."
+  },
+  {
+    "id": "ref-angolinha-angola",
+    "title": "Angolinha Angola",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Angola",
+      "Roda & jeu"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Angolinha angola\nAngolinha eu vou jogar",
+        "translations": {
+          "fr": "Angolinha angola\nJe vais jouer l'angolinha",
+          "en": "Angolinha angola\nI'm going to play angolinha",
+          "es": "Angolinha angola\nVoy a jugar angolinha"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Angolinha angola",
+        "translations": {
+          "fr": "Angolinha angola",
+          "en": "Angolinha angola",
+          "es": "Angolinha angola"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "No salão para vadiar",
+        "translations": {
+          "fr": "Dans la salle pour jouer librement",
+          "en": "In the hall to play freely",
+          "es": "En la sala para vadear"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 13",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 13",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-anum-nao-canta-em-gaiola",
+    "title": "Anum não canta em gaiola",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Nature",
+      "Liberté"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Anum não canta em gaiola\nNem bem dentro nem bem fora",
+        "translations": {
+          "fr": "L'ani ne chante pas en cage\nNi vraiment dedans ni vraiment dehors",
+          "en": "The ani bird doesn't sing in a cage\nNeither properly inside nor properly outside",
+          "es": "El aní no canta en jaula\nNi bien dentro ni bien fuera"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Anum não canta em gaiola",
+        "translations": {
+          "fr": "L'ani ne chante pas en cage",
+          "en": "The ani bird doesn't sing in a cage",
+          "es": "El aní no canta en jaula"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Só canta no formigueiro",
+        "translations": {
+          "fr": "Il ne chante qu'à la fourmilière",
+          "en": "It only sings at the anthill",
+          "es": "Solo canta en el hormiguero"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Anum não canta em gaiola",
+        "translations": {
+          "fr": "L'ani ne chante pas en cage",
+          "en": "The ani bird doesn't sing in a cage",
+          "es": "El aní no canta en jaula"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Quando vê formiga fora",
+        "translations": {
+          "fr": "Quand il voit les fourmis dehors",
+          "en": "When it sees ants outside",
+          "es": "Cuando ve hormigas fuera"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 13",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 13",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Anum / anu : oiseau du Brésil. Le refrain est explicitement indiqué dans le recueil."
+  },
+  {
+    "id": "ref-apanha-la-vaqueiro",
+    "title": "Apanha lá vaqueiro",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Nature",
+      "Travail"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Apanha lá vaqueiro\nApanha o jaleco de couro\nApanha o jaleco de couro\nNa porteira do corral",
+        "translations": {
+          "fr": "Attrape là-bas, vacher\nAttrape la veste en cuir\nAttrape la veste en cuir\nÀ la porte de l'enclos",
+          "en": "Pick it up there, cowherd\nPick up the leather jacket\nPick up the leather jacket\nAt the corral gate",
+          "es": "Recoge allá, vaquero\nRecoge la chaqueta de cuero\nRecoge la chaqueta de cuero\nEn la entrada del corral"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Apanha lá vaqueiro\nApanha o jaleco de couro",
+        "translations": {
+          "fr": "Attrape là-bas, vacher\nAttrape la veste en cuir",
+          "en": "Pick it up there, cowherd\nPick up the leather jacket",
+          "es": "Recoge allá, vaquero\nRecoge la chaqueta de cuero"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Apanha o jaleco de couro\nNão deixa o boi escapar",
+        "translations": {
+          "fr": "Attrape la veste en cuir\nNe laisse pas le bœuf s'échapper",
+          "en": "Pick up the leather jacket\nDon't let the ox escape",
+          "es": "Recoge la chaqueta de cuero\nNo dejes escapar al buey"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 13",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 13",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-barauna-caiu-quanto-mais-eu",
+    "title": "Baraúna caiu, quanto mais eu",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Nature",
+      "Philosophie"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Baraúna caiu, quanto mais eu\nQuanto mais eu, quanto mais eu",
+        "translations": {
+          "fr": "Le baraúna est tombé, à plus forte raison moi\nÀ plus forte raison moi, à plus forte raison moi",
+          "en": "The baraúna tree fell, how much more so me\nHow much more so me, how much more so me",
+          "es": "La baraúna cayó, cuánto más yo\nCuánto más yo, cuánto más yo"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Baraúna caiu, quanto mais eu",
+        "translations": {
+          "fr": "Le baraúna est tombé, à plus forte raison moi",
+          "en": "The baraúna tree fell, how much more so me",
+          "es": "La baraúna cayó, cuánto más yo"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Ê baraúna que é maior",
+        "translations": {
+          "fr": "Ô baraúna, qui est plus grand",
+          "en": "Oh baraúna, which is bigger",
+          "es": "Eh baraúna, que es mayor"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Baraúna caiu, quanto mais eu",
+        "translations": {
+          "fr": "Le baraúna est tombé, à plus forte raison moi",
+          "en": "The baraúna tree fell, how much more so me",
+          "es": "La baraúna cayó, cuánto más yo"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Ê mãe de Deus da Conceição",
+        "translations": {
+          "fr": "Ô mère de Dieu de la Conception",
+          "en": "Oh Mother of God of the Conception",
+          "es": "Oh Madre de Dios de la Concepción"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "Baraúna caiu, quanto mais eu",
+        "translations": {
+          "fr": "Le baraúna est tombé, à plus forte raison moi",
+          "en": "The baraúna tree fell, how much more so me",
+          "es": "La baraúna cayó, cuánto más yo"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "Quanto mais eu, quanto mais eu",
+        "translations": {
+          "fr": "À plus forte raison moi, à plus forte raison moi",
+          "en": "How much more so me, how much more so me",
+          "es": "Cuánto más yo, cuánto más yo"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 14",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 14",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-bate-palmas-pra-ele",
+    "title": "Bate palmas pra ele",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Roda & jeu",
+      "Encouragement"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Não maltrate este menino\nQue ele é bom até demais\nEscorrega na mandinga\nTropeça mas não cai\nO menino é bom",
+        "translations": {
+          "fr": "Ne maltraite pas ce garçon\nIl est même très doué\nIl glisse dans la mandinga\nIl trébuche mais ne tombe pas\nLe garçon est doué",
+          "en": "Don't mistreat this boy\nHe's more than good enough\nHe slips through the mandinga\nHe stumbles but doesn't fall\nThe boy is good",
+          "es": "No maltrates a este niño\nQue es demasiado bueno\nResbala en la mandinga\nTropieza pero no cae\nEl niño es bueno"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Bate palmas pra ele",
+        "translations": {
+          "fr": "Applaudis-le",
+          "en": "Clap for him",
+          "es": "Apláudelo"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "É menino é bom",
+        "translations": {
+          "fr": "Ce garçon est doué",
+          "en": "This boy is good",
+          "es": "El niño es bueno"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Bate palmas pra ele",
+        "translations": {
+          "fr": "Applaudis-le",
+          "en": "Clap for him",
+          "es": "Apláudelo"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "É menino é bom",
+        "translations": {
+          "fr": "Ce garçon est doué",
+          "en": "This boy is good",
+          "es": "El niño es bueno"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 15",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 15",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-beira-mar",
+    "title": "Beira Mar",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Mer & voyages"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Beira mar iô iô, beira mar iâ iâ",
+        "translations": {
+          "fr": "Au bord de la mer, iô iô, au bord de la mer, iâ iâ",
+          "en": "By the sea, iô iô, by the sea, iâ iâ",
+          "es": "A orillas del mar, iô iô, a orillas del mar, iâ iâ"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Beira mar iô iô, beira mar iâ iâ",
+        "translations": {
+          "fr": "Au bord de la mer, iô iô, au bord de la mer, iâ iâ",
+          "en": "By the sea, iô iô, by the sea, iâ iâ",
+          "es": "A orillas del mar, iô iô, a orillas del mar, iâ iâ"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "chorus",
+        "text": "Beira mar iô iô, beira mar iâ iâ",
+        "translations": {
+          "fr": "Au bord de la mer, iô iô, au bord de la mer, iâ iâ",
+          "en": "By the sea, iô iô, by the sea, iâ iâ",
+          "es": "A orillas del mar, iô iô, a orillas del mar, iâ iâ"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "verse",
+        "text": "Beira mar, beira mar",
+        "translations": {
+          "fr": "Au bord de la mer, au bord de la mer",
+          "en": "By the sea, by the sea",
+          "es": "A orillas del mar, a orillas del mar"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "chorus",
+        "text": "É de iô iô",
+        "translations": {
+          "fr": "C'est à iô iô",
+          "en": "It's iô iô's",
+          "es": "Es de iô iô"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "verse",
+        "text": "Beira mar, beira mar",
+        "translations": {
+          "fr": "Au bord de la mer, au bord de la mer",
+          "en": "By the sea, by the sea",
+          "es": "A orillas del mar, a orillas del mar"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "chorus",
+        "text": "É de iâ iâ",
+        "translations": {
+          "fr": "C'est à iâ iâ",
+          "en": "It's iâ iâ's",
+          "es": "Es de iâ iâ"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 15",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 15",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-beriba-e-pau-pra-fazer-berimbau",
+    "title": "Beriba é pau, pra fazer berimbau",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Instruments",
+      "Nature"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Beriba é pau\nPra fazer berimbau\nMas beriba é pau",
+        "translations": {
+          "fr": "Le beriba est un bois\nPour fabriquer un berimbau\nMais le beriba est un bois",
+          "en": "Beriba is wood\nFor making a berimbau\nBut beriba is wood",
+          "es": "El beriba es madera\nPara hacer un berimbau\nPero el beriba es madera"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Pra fazer berimbau",
+        "translations": {
+          "fr": "Pour fabriquer un berimbau",
+          "en": "To make a berimbau",
+          "es": "Para hacer un berimbau"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Beriba é pau",
+        "translations": {
+          "fr": "Le beriba est un bois",
+          "en": "Beriba is wood",
+          "es": "El beriba es madera"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Pra fazer berimbau",
+        "translations": {
+          "fr": "Pour fabriquer un berimbau",
+          "en": "To make a berimbau",
+          "es": "Para hacer un berimbau"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Beriba é pau",
+        "translations": {
+          "fr": "Le beriba est un bois",
+          "en": "Beriba is wood",
+          "es": "El beriba es madera"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 15",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 15",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-boa-viagem",
+    "title": "Boa Viagem",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Adeus",
+      "Mer & voyages"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Adeus, adeus",
+        "translations": {
+          "fr": "Adieu, adieu",
+          "en": "Farewell, farewell",
+          "es": "Adiós, adiós"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Boa viagem",
+        "translations": {
+          "fr": "Bon voyage",
+          "en": "Have a good journey",
+          "es": "Buen viaje"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Eu vou-me embora",
+        "translations": {
+          "fr": "Je m'en vais",
+          "en": "I'm leaving",
+          "es": "Me voy"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Boa viagem",
+        "translations": {
+          "fr": "Bon voyage",
+          "en": "Have a good journey",
+          "es": "Buen viaje"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Eu vou com Deus",
+        "translations": {
+          "fr": "Je pars avec Dieu",
+          "en": "I go with God",
+          "es": "Me voy con Dios"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "Boa viagem",
+        "translations": {
+          "fr": "Bon voyage",
+          "en": "Have a good journey",
+          "es": "Buen viaje"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "E com Nossa Senhora",
+        "translations": {
+          "fr": "Et avec Notre-Dame",
+          "en": "And with Our Lady",
+          "es": "Y con Nuestra Señora"
+        }
+      },
+      {
+        "id": "p8",
+        "type": "chorus",
+        "text": "Boa viagem",
+        "translations": {
+          "fr": "Bon voyage",
+          "en": "Have a good journey",
+          "es": "Buen viaje"
+        }
+      },
+      {
+        "id": "p9",
+        "type": "verse",
+        "text": "Adeus",
+        "translations": {
+          "fr": "Adieu",
+          "en": "Farewell",
+          "es": "Adiós"
+        }
+      },
+      {
+        "id": "p10",
+        "type": "chorus",
+        "text": "Boa viagem",
+        "translations": {
+          "fr": "Bon voyage",
+          "en": "Have a good journey",
+          "es": "Buen viaje"
+        }
+      },
+      {
+        "id": "p11",
+        "type": "verse",
+        "text": "Eu vou",
+        "translations": {
+          "fr": "Je pars",
+          "en": "I'm going",
+          "es": "Me voy"
+        }
+      },
+      {
+        "id": "p12",
+        "type": "chorus",
+        "text": "Boa viagem",
+        "translations": {
+          "fr": "Bon voyage",
+          "en": "Have a good journey",
+          "es": "Buen viaje"
+        }
+      },
+      {
+        "id": "p13",
+        "type": "verse",
+        "text": "Pelo mar afora",
+        "translations": {
+          "fr": "Au large, sur la mer",
+          "en": "Out across the sea",
+          "es": "Mar adentro"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 17",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 17",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-boiadeiro-meu-mano",
+    "title": "Boiadeiro, meu mano",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Travail",
+      "Nature"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Boiadeiro, meu mano,\nSegura a boiada, boiadeiro\nSegura a boiada, meu mano\nSegura a boiada, meu mano",
+        "translations": {
+          "fr": "Vacher, mon frère,\nRetiens le troupeau, vacher\nRetiens le troupeau, mon frère\nRetiens le troupeau, mon frère",
+          "en": "Cowherd, my brother,\nHold the herd, cowherd\nHold the herd, my brother\nHold the herd, my brother",
+          "es": "Vaquero, hermano mío,\nSujeta el ganado, vaquero\nSujeta el ganado, hermano mío\nSujeta el ganado, hermano mío"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Boiadeiro, meu mano,\nSegura a boiada, boiadeiro\nSegura a boiada, meu mano\nSegura a boiada, meu mano",
+        "translations": {
+          "fr": "Vacher, mon frère,\nRetiens le troupeau, vacher\nRetiens le troupeau, mon frère\nRetiens le troupeau, mon frère",
+          "en": "Cowherd, my brother,\nHold the herd, cowherd\nHold the herd, my brother\nHold the herd, my brother",
+          "es": "Vaquero, hermano mío,\nSujeta el ganado, vaquero\nSujeta el ganado, hermano mío\nSujeta el ganado, hermano mío"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 17",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 17",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-bom-vaqueiro-bom-vaqueiro",
+    "title": "Bom vaqueiro, bom vaqueiro",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Nature",
+      "Travail"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Bom vaqueiro, bom vaqueiro\nBom vaqueiro é lançador",
+        "translations": {
+          "fr": "Bon vacher, bon vacher\nLe bon vacher sait lancer",
+          "en": "Good cowherd, good cowherd\nA good cowherd can cast",
+          "es": "Buen vaquero, buen vaquero\nEl buen vaquero sabe lanzar"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Bom vaqueiro, bom vaqueiro",
+        "translations": {
+          "fr": "Bon vacher, bon vacher",
+          "en": "Good cowherd, good cowherd",
+          "es": "Buen vaquero, buen vaquero"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Não deixa o boi fugir",
+        "translations": {
+          "fr": "Il ne laisse pas le bœuf s'enfuir",
+          "en": "He doesn't let the ox escape",
+          "es": "No deja escapar al buey"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Bom vaqueiro, bom vaqueiro",
+        "translations": {
+          "fr": "Bon vacher, bon vacher",
+          "en": "Good cowherd, good cowherd",
+          "es": "Buen vaquero, buen vaquero"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Bom vaqueiro amarra o gado",
+        "translations": {
+          "fr": "Le bon vacher attache le bétail",
+          "en": "A good cowherd ties the cattle",
+          "es": "El buen vaquero ata el ganado"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "Bom vaqueiro, bom vaqueiro",
+        "translations": {
+          "fr": "Bon vacher, bon vacher",
+          "en": "Good cowherd, good cowherd",
+          "es": "Buen vaquero, buen vaquero"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "Lá na porta do curral",
+        "translations": {
+          "fr": "Là, à l'entrée de l'enclos",
+          "en": "There at the corral gate",
+          "es": "Allí en la puerta del corral"
+        }
+      },
+      {
+        "id": "p8",
+        "type": "chorus",
+        "text": "Bom vaqueiro, bom vaqueiro",
+        "translations": {
+          "fr": "Bon vacher, bon vacher",
+          "en": "Good cowherd, good cowherd",
+          "es": "Buen vaquero, buen vaquero"
+        }
+      },
+      {
+        "id": "p9",
+        "type": "verse",
+        "text": "Segura sua boiada",
+        "translations": {
+          "fr": "Il retient son troupeau",
+          "en": "He holds his herd",
+          "es": "Sujeta su ganado"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 18",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 18",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-cala-a-boca-menino-que-tu-apanha",
+    "title": "Cala a boca menino, que tu apanha",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Mémoire"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Cala a boca menino, que tu apanha\nQue tu apanha, que tu apanha",
+        "translations": {
+          "fr": "Tais-toi, garçon, ou tu recevras des coups\nTu recevras des coups, tu recevras des coups",
+          "en": "Be quiet, boy, or you'll get hit\nYou'll get hit, you'll get hit",
+          "es": "Cállate, niño, que te van a pegar\nQue te van a pegar, que te van a pegar"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Cala a boca menino, que tu apanha",
+        "translations": {
+          "fr": "Tais-toi, garçon, ou tu recevras des coups",
+          "en": "Be quiet, boy, or you'll get hit",
+          "es": "Cállate, niño, que te van a pegar"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Que tu apanha, que tu apanha",
+        "translations": {
+          "fr": "Tu recevras des coups, tu recevras des coups",
+          "en": "You'll get hit, you'll get hit",
+          "es": "Que te van a pegar, que te van a pegar"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 19",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 19",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Texte historique ; ne constitue pas une consigne pédagogique."
+  },
+  {
+    "id": "ref-avisa-meu-mano",
+    "title": "Avisa meu mano",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Angola",
+      "Roda & jeu"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Avisa meu mano, avisa meu mano\nAvisa meu mano, Capoeira de Angola mandou me chamar",
+        "translations": {
+          "fr": "Préviens mon frère, préviens mon frère\nPréviens mon frère, la capoeira Angola m'a fait appeler",
+          "en": "Tell my brother, tell my brother\nTell my brother, Angola capoeira sent for me",
+          "es": "Avisa a mi hermano, avisa a mi hermano\nAvisa a mi hermano, la capoeira de Angola me mandó llamar"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Avisa meu mano, avisa meu mano",
+        "translations": {
+          "fr": "Préviens mon frère, préviens mon frère",
+          "en": "Tell my brother, tell my brother",
+          "es": "Avisa a mi hermano, avisa a mi hermano"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Avisa meu mano, Capoeira de Angola mandou me chamar",
+        "translations": {
+          "fr": "Préviens mon frère, la capoeira Angola m'a fait appeler",
+          "en": "Tell my brother, Angola capoeira sent for me",
+          "es": "Avisa a mi hermano, la capoeira de Angola me mandó llamar"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Avisa meu mano, avisa meu mano",
+        "translations": {
+          "fr": "Préviens mon frère, préviens mon frère",
+          "en": "Tell my brother, tell my brother",
+          "es": "Avisa a mi hermano, avisa a mi hermano"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Avisa meu mano, Capoeira de Angola mandou me chamar",
+        "translations": {
+          "fr": "Préviens mon frère, la capoeira Angola m'a fait appeler",
+          "en": "Tell my brother, Angola capoeira sent for me",
+          "es": "Avisa a mi hermano, la capoeira de Angola me mandó llamar"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 14",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 14",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-bahia-que-tem-dende",
+    "title": "Bahia que tem dendê",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Lieux & origines",
+      "Bahia"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Oi Bahia que tem dendê, Bahia que tem dendê",
+        "translations": {
+          "fr": "Oh Bahia qui a du dendê, Bahia qui a du dendê",
+          "en": "Oh Bahia with dendê, Bahia with dendê",
+          "es": "Oh Bahía que tiene dendê, Bahía que tiene dendê"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Oi Bahia que tem dendê, Bahia que tem dendê",
+        "translations": {
+          "fr": "Oh Bahia qui a du dendê, Bahia qui a du dendê",
+          "en": "Oh Bahia with dendê, Bahia with dendê",
+          "es": "Oh Bahía que tiene dendê, Bahía que tiene dendê"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Bahia terra bonita, terra boa de se ver",
+        "translations": {
+          "fr": "Bahia, beau pays, agréable à voir",
+          "en": "Bahia, beautiful land, a lovely place to see",
+          "es": "Bahía, tierra bonita, tierra agradable de ver"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Oi Bahia que tem dendê, Bahia que tem dendê",
+        "translations": {
+          "fr": "Oh Bahia qui a du dendê, Bahia qui a du dendê",
+          "en": "Oh Bahia with dendê, Bahia with dendê",
+          "es": "Oh Bahía que tiene dendê, Bahía que tiene dendê"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Bahia de Jorge Amado, Seu Pastinha e Aberrê",
+        "translations": {
+          "fr": "La Bahia de Jorge Amado, de Seu Pastinha et d'Aberrê",
+          "en": "The Bahia of Jorge Amado, Seu Pastinha and Aberrê",
+          "es": "La Bahía de Jorge Amado, Seu Pastinha y Aberrê"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 14",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 14",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-ai-ai-ai-ai-doutor",
+    "title": "Ai ai ai ai doutor",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Roda & jeu"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Ai ai ai ai doutor\nPra jogar Capoeira eu vou, eu vou",
+        "translations": {
+          "fr": "Aïe, aïe, aïe, aïe, docteur\nJe vais jouer à la capoeira, j'y vais",
+          "en": "Oh, oh, oh, oh, doctor\nI'm going to play capoeira, I'm going",
+          "es": "Ay, ay, ay, ay, doctor\nVoy a jugar capoeira, voy"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Ai ai ai ai doutor",
+        "translations": {
+          "fr": "Aïe, aïe, aïe, aïe, docteur",
+          "en": "Oh, oh, oh, oh, doctor",
+          "es": "Ay, ay, ay, ay, doctor"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Pra jogar Capoeira eu vou, eu vou",
+        "translations": {
+          "fr": "Je vais jouer à la capoeira, j'y vais",
+          "en": "I'm going to play capoeira, I'm going",
+          "es": "Voy a jugar capoeira, voy"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, corridos p. 12",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "corridos p. 12",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Version publiée dans le recueil, non exhaustive des variantes orales. Les réponses suivent le marquage du recueil."
+  },
+  {
+    "id": "ref-capoeira-e-uma-arte",
+    "title": "Capoeira é uma Arte",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Histoire",
+      "Angola"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "intro",
+        "text": "Iê!",
+        "translations": {
+          "fr": "Iê !",
+          "en": "Iê!",
+          "es": "¡Iê!"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "verse",
+        "text": "Capoeira é uma arte\nQue o negro inventou\nFoi na luta de duas zebras\nQue o N'golo se criou\nChegando aqui no Brasil\nCapoeira se chamou\nGinga e dança, que era arte\nEm arma se transformou\nPara libertar o negro\nDa senzala do senhor\nCamará",
+        "translations": {
+          "fr": "La capoeira est un art\nInventé par les Noirs\nC'est dans le combat de deux zèbres\nQue le N'golo a pris forme\nEn arrivant ici, au Brésil\nIl a pris le nom de capoeira\nGinga et danse, qui étaient un art\nSe sont transformées en arme\nPour libérer les Noirs\nDe la senzala du maître\nCamarade",
+          "en": "Capoeira is an art\nInvented by Black people\nIt was in the fight of two zebras\nThat N'golo took shape\nArriving here in Brazil\nIt was called capoeira\nGinga and dance, once an art\nTurned into a weapon\nTo free Black people\nFrom the enslaver's quarters\nComrade",
+          "es": "La capoeira es un arte\nQue inventó la gente negra\nFue en la lucha de dos cebras\nDonde se creó el N'golo\nAl llegar aquí a Brasil\nSe llamó capoeira\nGinga y danza, que eran arte\nSe transformaron en arma\nPara liberar a la gente negra\nDe la senzala del señor\nCamarada"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-songs.com/chansons/capoeira-e-uma-arte/",
+    "sources": [
+      {
+        "name": "Capoeira Songs — fiche domaine public",
+        "url": "https://capoeira-songs.com/chansons/capoeira-e-uma-arte/"
+      }
+    ],
+    "rights": "Domaine public indiqué par la source ; qualification indépendante non certifiée.",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "Texte présenté comme corrido par la source, mais sans chœur indiqué. La filiation historique évoquée est une tradition interprétative."
+  },
+  {
+    "id": "ref-iuna-e-mandingueira",
+    "title": "Iúna é Mandingueira",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Nature",
+      "Mandinga"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "intro",
+        "text": "Iê!",
+        "translations": {
+          "fr": "Iê !",
+          "en": "Iê!",
+          "es": "¡Iê!"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "verse",
+        "text": "Iúna é mandingueira\nIúna é mandingueira\nQuando tá no bebedor\nDiz que é rápida e ligeira\nMas capoeira matou\nDigo adeus Maracangalha\nQue é terra de matador\nCamará",
+        "translations": {
+          "fr": "L'iúna est rusée\nL'iúna est rusée\nQuand elle est à l'abreuvoir\nOn dit qu'elle est rapide et vive\nMais la capoeira l'a tuée\nJe dis adieu à Maracangalha\nQui est une terre de tueurs\nCamarade",
+          "en": "The iúna is crafty\nThe iúna is crafty\nWhen it is at the watering place\nThey say it is quick and nimble\nBut capoeira killed it\nI bid farewell to Maracangalha\nWhich is a land of killers\nComrade",
+          "es": "La iúna es astuta\nLa iúna es astuta\nCuando está en el bebedero\nDicen que es rápida y ligera\nPero la capoeira la mató\nDigo adiós a Maracangalha\nQue es tierra de matadores\nCamarada"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-songs.com/chansons/iuna-e-mandingueira/",
+    "sources": [
+      {
+        "name": "Capoeira Songs — fiche domaine public",
+        "url": "https://capoeira-songs.com/chansons/iuna-e-mandingueira/"
+      }
+    ],
+    "rights": "Domaine public indiqué par la source ; qualification indépendante non certifiée.",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives FR, EN, ES ; non relues. Adaptation du découpage et suppression des appels de notes.",
+    "notes": "La source ne marque pas de chœur. Iúna est conservé comme terme culturel."
+  },
+  {
+    "id": "ref-ie-viva-meu-deus",
+    "title": "Iê Viva Meu Deus",
+    "type": "louvacao",
+    "tags": [
+      "Tradition orale",
+      "Angola",
+      "Spiritualité",
+      "Ouverture"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Iê viva meu Deus",
+        "translations": {
+          "fr": "Iê, vive mon Dieu",
+          "en": "Iê, long live my God",
+          "es": "Iê, viva mi Dios",
+          "de": "Iê, es lebe mein Gott",
+          "it": "Iê, viva il mio Dio",
+          "nl": "Iê, leve mijn God",
+          "pl": "Iê, niech żyje mój Bóg",
+          "ja": "イエ、わが神に栄光あれ",
+          "ko": "이예, 나의 신 만세",
+          "zh": "Iê，愿我的神长存",
+          "ar": "إييه، ليحيا إلهي",
+          "ru": "Иэ, да здравствует мой Бог"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Iê viva meu Deus, camará",
+        "translations": {
+          "fr": "Iê, vive mon Dieu, camarade",
+          "en": "Iê, long live my God, comrade",
+          "es": "Iê, viva mi Dios, camarada",
+          "de": "Iê, es lebe mein Gott, Kamerad",
+          "it": "Iê, viva il mio Dio, Compagno",
+          "nl": "Iê, leve mijn God, Kameraad",
+          "pl": "Iê, niech żyje mój Bóg, Towarzyszu",
+          "ja": "イエ、わが神に栄光あれ, 仲間よ",
+          "ko": "이예, 나의 신 만세, 동료여",
+          "zh": "Iê，愿我的神长存, 伙伴啊",
+          "ar": "إييه، ليحيا إلهي, يا رفيقي",
+          "ru": "Иэ, да здравствует мой Бог, Товарищ"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Iê viva meu Mestre",
+        "translations": {
+          "fr": "Iê, vive mon mestre",
+          "en": "Iê, long live my mestre",
+          "es": "Iê, viva mi mestre",
+          "de": "Iê, es lebe mein Mestre",
+          "it": "Iê, viva il mio mestre",
+          "nl": "Iê, leve mijn mestre",
+          "pl": "Iê, niech żyje mój mestre",
+          "ja": "イエ、わが師に栄光あれ",
+          "ko": "이예, 나의 스승 만세",
+          "zh": "Iê，愿我的师父长存",
+          "ar": "إييه، ليحيا معلمي",
+          "ru": "Иэ, да здравствует мой мастер"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Iê viva meu Mestre, camará",
+        "translations": {
+          "fr": "Iê, vive mon mestre, camarade",
+          "en": "Iê, long live my mestre, comrade",
+          "es": "Iê, viva mi mestre, camarada",
+          "de": "Iê, es lebe mein Mestre, Kamerad",
+          "it": "Iê, viva il mio mestre, Compagno",
+          "nl": "Iê, leve mijn mestre, Kameraad",
+          "pl": "Iê, niech żyje mój mestre, Towarzyszu",
+          "ja": "イエ、わが師に栄光あれ, 仲間よ",
+          "ko": "이예, 나의 스승 만세, 동료여",
+          "zh": "Iê，愿我的师父长存, 伙伴啊",
+          "ar": "إييه، ليحيا معلمي, يا رفيقي",
+          "ru": "Иэ, да здравствует мой мастер, Товарищ"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Iê a capoeira",
+        "translations": {
+          "fr": "Iê, la capoeira",
+          "en": "Iê, capoeira",
+          "es": "Iê, la capoeira",
+          "de": "Iê, die Capoeira",
+          "it": "Iê, la capoeira",
+          "nl": "Iê, de capoeira",
+          "pl": "Iê, capoeira",
+          "ja": "イエ、カポエイラ",
+          "ko": "이예, 카포에이라",
+          "zh": "Iê，卡波耶拉",
+          "ar": "إييه، الكابويرا",
+          "ru": "Иэ, капоэйра"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "Iê a capoeira, camará",
+        "translations": {
+          "fr": "Iê, la capoeira, camarade",
+          "en": "Iê, capoeira, comrade",
+          "es": "Iê, la capoeira, camarada",
+          "de": "Iê, die Capoeira, Kamerad",
+          "it": "Iê, la capoeira, Compagno",
+          "nl": "Iê, de capoeira, Kameraad",
+          "pl": "Iê, capoeira, Towarzyszu",
+          "ja": "イエ、カポエイラ, 仲間よ",
+          "ko": "이예, 카포에이라, 동료여",
+          "zh": "Iê，卡波耶拉, 伙伴啊",
+          "ar": "إييه، الكابويرا, يا رفيقي",
+          "ru": "Иэ, капоэйра, Товарищ"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "Iê de angola",
+        "translations": {
+          "fr": "Iê, d'Angola",
+          "en": "Iê, from Angola",
+          "es": "Iê, de Angola",
+          "de": "Iê, aus Angola",
+          "it": "Iê, dall'Angola",
+          "nl": "Iê, uit Angola",
+          "pl": "Iê, z Angoli",
+          "ja": "イエ、アンゴラから",
+          "ko": "이예, 앙골라에서",
+          "zh": "Iê，来自安哥拉",
+          "ar": "إييه، من أنغولا",
+          "ru": "Иэ, из Анголы"
+        }
+      },
+      {
+        "id": "p8",
+        "type": "chorus",
+        "text": "Iê de angola, camará",
+        "translations": {
+          "fr": "Iê, d'Angola, camarade",
+          "en": "Iê, from Angola, comrade",
+          "es": "Iê, de Angola, camarada",
+          "de": "Iê, aus Angola, Kamerad",
+          "it": "Iê, dall'Angola, Compagno",
+          "nl": "Iê, uit Angola, Kameraad",
+          "pl": "Iê, z Angoli, Towarzyszu",
+          "ja": "イエ、アンゴラから, 仲間よ",
+          "ko": "이예, 앙골라에서, 동료여",
+          "zh": "Iê，来自安哥拉, 伙伴啊",
+          "ar": "إييه، من أنغولا, يا رفيقي",
+          "ru": "Иэ, из Анголы, Товарищ"
+        }
+      }
+    ],
+    "author": "Tradition orale",
+    "source": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf",
+    "sources": [
+      {
+        "name": "Cancioneiro da Capoeira Angola — Treinel Pierre (GCALV), Salade Culturelle, éd. 2020, louvações p. 25",
+        "url": "https://capoeira-angola-montpellier.org/wp-content/uploads/2020/04/cancionero_capoeira_angola_2020_v2-1.pdf"
+      }
+    ],
+    "rights": "Adaptation non commerciale de la sélection de Treinel Pierre, Salade Culturelle (2020), CC BY-NC-SA 4.0. Droits des compositions distincts de ceux du recueil.",
+    "license": "CC-BY-NC-SA-4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "sourcePage": "louvações p. 25",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives dans les 12 langues, non relues.",
+    "notes": "Séquence rituelle de quatre appels, réponse complète indiquée par le recueil ; ordre choisi pour la pratique."
+  }
+]);
+export function mergeCatalog(state){const byId=new Map(state.songs.map(s=>[s.id,s]));for(const song of TRADITIONAL){const old=byId.get(song.id);if(!old||old.reference||old.traditional&&!old.editable){byId.set(song.id,structuredClone(song));}}const referenced=new Set([...(state.favorites||[]),...Object.keys(state.flags||{}),...(state.groups||[]).flatMap(g=>g.songIds),...Object.values(state.ratings||{}).flatMap(x=>Object.keys(x))]);return {...state,songs:[...byId.values()].filter(s=>!s.reference&&!s.demo||referenced.has(s.id))};}

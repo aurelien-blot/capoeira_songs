@@ -27,3 +27,5 @@ body{background:radial-gradient(ellipse at 93% 0%,#074e3299 0%,transparent 40%),
 .lyric-section{background:#102d3e;border-color:#22506b}.lyric-section.chorus{background:#103c2a;border-color:#1c8f4e;border-left:3px solid #ffdf37}.chorus .section-type{color:#ffdf37}
 .rating-score,.rate-star.filled{color:#ffdf37}.license-note{color:#c9dce9;font-size:12px;overflow-wrap:anywhere}
 @media(max-width:800px){.topbar{background:#082536}.topbar nav{background:#082536;border-top:2px solid #009c3b}}
+
+.translation-tools{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;padding:12px;border:1px solid var(--border);border-radius:10px}.auto-label{display:block;color:var(--muted);font-size:11px;margin-top:8px}.credits summary{cursor:pointer;color:var(--accent);font-weight:650}.credits p{padding:6px 0}

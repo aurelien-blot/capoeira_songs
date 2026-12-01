@@ -1,4 +1,4 @@
-import {validSong} from './model.js';
+import {validSong,cleanTags} from './model.js';
 // Fetch is local to the loopback server. No document or lyrics are uploaded.
 export async function readSourceCatalog(fetcher=globalThis.fetch){
   const response=await fetcher('/src/generated/catalog.json');
@@ -11,8 +11,8 @@ export async function readSourceCatalog(fetcher=globalThis.fetch){
 const fingerprint=s=>s.sections.map(p=>p.text).join('\n').normalize('NFC').replace(/\s+/gu,' ').trim();
 /** Additive and idempotent. Existing IDs and personal fields always survive. */
 export function mergeSourceCatalog(state,pack){
-  if(!pack)return state;
-  const songs=state.songs.map(s=>structuredClone(s));
+  const songs=state.songs.map(s=>({...structuredClone(s),tags:cleanTags(s.tags)}));
+  if(!pack)return {...state,songs};
   const ids=new Map(songs.map(s=>[s.id,s]));
   const texts=new Map(songs.filter(s=>!s.reference&&!s.demo).map(s=>[fingerprint(s),s]));
   for(const item of pack.songs){
@@ -23,7 +23,7 @@ export function mergeSourceCatalog(state,pack){
       old.catalogAliases=[...new Set([...(old.catalogAliases||[]),item.id])];
       continue;
     }
-    const song=structuredClone(item);songs.push(song);ids.set(song.id,song);texts.set(fingerprint(song),song);
+    const song=structuredClone(item);song.tags=cleanTags(song.tags);songs.push(song);ids.set(song.id,song);texts.set(fingerprint(song),song);
   }
   return {...state,songs};
 }

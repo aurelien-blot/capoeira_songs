@@ -18,7 +18,7 @@ export function createSong(){return {id:uid(),title:'',type:'corrido',author:'',
 export function createGroup(name){return {id:uid(),name:name.trim(),songIds:[],code:uid().replace(/-/g,'').slice(0,8).toUpperCase()};}
 export function toggle(list,id){return list.includes(id)?list.filter(x=>x!==id):[...list,id];}
 export function setFlag(map,id,flag){if(Object.hasOwn(FLAGS,flag))map[id]=flag;else delete map[id];}
-export function normalizeBackup(input){if(!input||input.version!==1||!Array.isArray(input.songs)||!input.songs.every(validSong)||new Set(input.songs.map(s=>s.id)).size!==input.songs.length)throw Error('Fichier incompatible ou chansons invalides.');const ids=new Set(input.songs.map(s=>s.id));const safeFlags=(obj,allowed)=>Object.fromEntries(Object.entries(obj||{}).filter(([k,v])=>allowed.has(k)&&Object.hasOwn(FLAGS,v)));const flags=safeFlags(input.flags,ids);const legacy=input.sectionFlags||{};for(const song of input.songs){if(Object.hasOwn(flags,song.id))continue;const values=song.sections.map(p=>Object.hasOwn(legacy,song.id+':'+p.id)?legacy[song.id+':'+p.id]:null);if(values.includes('learn'))flags[song.id]='learn';else if(values.includes('review'))flags[song.id]='review';else if(values.length&&values.every(v=>v==='known'))flags[song.id]='known';}return {version:1,language:Object.hasOwn(LANGUAGES,input.language)?input.language:'fr',showTranslation:!!input.showTranslation,songs:input.songs,favorites:Array.isArray(input.favorites)?input.favorites.filter(x=>ids.has(x)):[],flags,ratings:normalizeRatings(input.ratings,ids),groups:(Array.isArray(input.groups)?input.groups:[]).filter(g=>g&&typeof g.id==='string'&&typeof g.name==='string'&&typeof g.code==='string'&&Array.isArray(g.songIds)).map(g=>({...g,songIds:g.songIds.filter(x=>ids.has(x))}))};}
+export function normalizeBackup(input){if(!input||input.version!==1||!Array.isArray(input.songs)||!input.songs.every(validSong)||new Set(input.songs.map(s=>s.id)).size!==input.songs.length)throw Error('Fichier incompatible ou chansons invalides.');const ids=new Set(input.songs.map(s=>s.id));const safeFlags=(obj,allowed)=>Object.fromEntries(Object.entries(obj||{}).filter(([k,v])=>allowed.has(k)&&Object.hasOwn(FLAGS,v)));const flags=safeFlags(input.flags,ids);const legacy=input.sectionFlags||{};for(const song of input.songs){if(Object.hasOwn(flags,song.id))continue;const values=song.sections.map(p=>Object.hasOwn(legacy,song.id+':'+p.id)?legacy[song.id+':'+p.id]:null);if(values.includes('learn'))flags[song.id]='learn';else if(values.includes('review'))flags[song.id]='review';else if(values.length&&values.every(v=>v==='known'))flags[song.id]='known';}return {version:1,language:Object.hasOwn(LANGUAGES,input.language)?input.language:'fr',showTranslation:!!input.showTranslation,songs:input.songs.map(s=>({...s,tags:cleanTags(s.tags)})),favorites:Array.isArray(input.favorites)?input.favorites.filter(x=>ids.has(x)):[],flags,ratings:normalizeRatings(input.ratings,ids),groups:(Array.isArray(input.groups)?input.groups:[]).filter(g=>g&&typeof g.id==='string'&&typeof g.name==='string'&&typeof g.code==='string'&&Array.isArray(g.songIds)).map(g=>({...g,songIds:g.songIds.filter(x=>ids.has(x))}))};}
 
 // Count section types independently. Repeated chorus text keeps the original chorus number.
 export function sectionLabels(sections){const counts={verse:0,chorus:0,intro:0};const choruses=new Map();return sections.map(p=>{if(p.type==='chorus'){const key=norm(p.text).replace(/[^\p{L}\p{N}]+/gu,' ').trim();if(!choruses.has(key))choruses.set(key,++counts.chorus);return 'Chœur '+choruses.get(key);}return SECTION_TYPES[p.type]+' '+(++counts[p.type]);});}
@@ -40,7 +40,7 @@ export function mergeSongCollection(state,collection){
   const names=new Set(songs.filter(s=>!s.reference&&!s.demo).flatMap(s=>[s.title,...(Array.isArray(s.aliases)?s.aliases:[])].map(key)));
   let added=0,skipped=0,variants=0;
   for(const item of collection.songs){
-    const s=structuredClone(item),fp=fingerprint(s);
+    const s=structuredClone(item);s.tags=cleanTags(s.tags);const fp=fingerprint(s);
     if(ids.has(s.id)||texts.has(fp)){skipped++;continue;}
     const titleKey=key(s.title);
     if(names.has(titleKey)){
@@ -52,3 +52,5 @@ export function mergeSongCollection(state,collection){
   }
   return {state:{...state,songs},added,skipped,variants};
 }
+
+export function cleanTags(tags){return [...new Set((tags||[]).filter(t=>typeof t==='string').map(t=>t.trim()).filter(t=>t&&!/^recueils? personnels?$/i.test(norm(t).replace(/\s+/g,' '))))];}

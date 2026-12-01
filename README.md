@@ -115,3 +115,7 @@ Une version est déjà dans le catalogue de base : 456 ajouts, soit 497 fiches e
 3 546 sections au total. Ces chiffres ne certifient pas une relecture exhaustive
 des chants. Le JSON de l'ancienne conversation n'était pas accessible sur cet
 ordinateur ; sa contribution a été reconstruite à partir du PDF original retrouvé.
+
+## v0.6.2
+
+Bloc Informations retiré des fiches ; attribution conservée dans les données et les crédits des réglages. Nettoyage des tags « Recueil personnel » et « Recueils personnels », y compris sur les sauvegardes et à l'import. Mémoire de traduction à partir des traductions rédigées existantes et de 29 expressions supplémentaires dans 12 langues ; correspondance sur sections ou lignes complètes uniquement, sans écraser les traductions existantes. Traduction locale facultative des sections manquantes via l'API Translator de Chrome, si disponible, avec cache IndexedDB et indication automatique. Les traductions de tout le corpus ne sont pas préproduites. Aucune traduction anglaise des recueils reprise.

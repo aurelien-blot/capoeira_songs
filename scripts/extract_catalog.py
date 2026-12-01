@@ -59,7 +59,7 @@ def extract(path, profile):
             current['title']+=' '+text
             return
         finish()
-        current={'title':text,'type':genre,'tags':['Recueils personnels'], 'author':'', 'source':attribution,
+        current={'title':text,'type':genre,'tags':[], 'author':'', 'source':attribution,
                  'rights':'Droits des compositions non vérifiés ; aucune qualification automatique de domaine public. Attribution du recueil conservée.',
                  'editable':False,'demo':False,'reference':False,'localCatalog':True,'sections':[],
                  'pages':[page], '_source':[], 'attribution':attribution,

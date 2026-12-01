@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {spawn} from 'node:child_process';
 import {once} from 'node:events';
 test('serveur local : catalogue accessible, documents et configuration privés inaccessibles',async()=>{
-  const child=spawn(process.execPath,['server.mjs'],{env:{...process.env,PORT:'5197'},windowsHide:true,stdio:['ignore','pipe','pipe']});
+  const child=spawn(process.execPath,['server.mjs'],{env:{...process.env,PORT:'5197',CAPOEIRA_SOURCES:'private/test-without-documents',CAPOEIRA_PYTHON:'python-intentionally-unavailable'},windowsHide:true,stdio:['ignore','pipe','pipe']});
   let logs='';child.stdout.on('data',x=>logs+=x);child.stderr.on('data',x=>logs+=x);
   try{
     const base='http://127.0.0.1:5197';let response;

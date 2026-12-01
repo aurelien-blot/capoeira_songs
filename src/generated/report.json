@@ -1,0 +1,115 @@
+{
+  "extractorVersion": 1,
+  "sources": [
+    {
+      "file": "Carnet-chants-Angoleiros-do-Mar-Cherbourg.pdf",
+      "sha256": "42bc88ea7a2975e345dee70d45eb53db2422984898ea7617618c589ceea9b068",
+      "pages": 43,
+      "records": 90,
+      "excluded": [
+        {
+          "title": "Parabéns pra você",
+          "pages": [
+            28
+          ],
+          "reason": "anniversaire"
+        }
+      ],
+      "unassignedLines": []
+    },
+    {
+      "file": "capoeira_songbook.pdf",
+      "sha256": "af3ba3a330e7903ef746836f1f9410691a317d8f13cbb3bc6ec718e8963ae447",
+      "pages": 51,
+      "records": 49,
+      "excluded": [
+        {
+          "title": "Parabéns",
+          "pages": [
+            2
+          ],
+          "reason": "anniversaire"
+        }
+      ],
+      "unassignedLines": []
+    },
+    {
+      "file": "basic_list_of_songs.pdf",
+      "sha256": "dc168348290140ff6df957f553225874299421467e315506e90942014b079693",
+      "pages": 7,
+      "records": 15,
+      "excluded": [
+        {
+          "title": "Parabéns pra você",
+          "pages": [
+            3
+          ],
+          "reason": "anniversaire"
+        }
+      ],
+      "unassignedLines": []
+    },
+    {
+      "file": "Cançao-de-Capoeira.pdf",
+      "sha256": "3766df8945cc074dab387508467e0e28f5abe0f3069517378b200ee2b15fdbdd",
+      "pages": 18,
+      "records": 18,
+      "excluded": [
+        {
+          "title": "Parabéns pra você",
+          "pages": [
+            18
+          ],
+          "reason": "anniversaire"
+        }
+      ],
+      "unassignedLines": []
+    },
+    {
+      "file": "capoeira_lyrics.pdf",
+      "sha256": "5fc6fbe6f8980c07c907ef8001fc4029c2110f095a83604181e93fba6789e427",
+      "pages": 60,
+      "records": 174,
+      "excluded": [
+        {
+          "title": "Parabéns pra você",
+          "pages": [
+            42
+          ],
+          "reason": "anniversaire"
+        }
+      ],
+      "unassignedLines": []
+    },
+    {
+      "file": "Capoeira_Song_Compendium_Version_1.0_International.pdf",
+      "sha256": "f2e5dbf369c985aa22f2b6a55dba33b4832ba9f814157da27c6d60066ec6dde2",
+      "pages": 91,
+      "records": 130,
+      "excluded": [
+        {
+          "title": "Parabéns pra você",
+          "pages": [
+            45
+          ],
+          "reason": "anniversaire"
+        }
+      ],
+      "unassignedLines": []
+    }
+  ],
+  "missing": [],
+  "suppliedJson": false,
+  "compendiumFallback": true,
+  "rawRecords": 476,
+  "exactDuplicates": 19,
+  "titleVariants": 108,
+  "songs": 457,
+  "sections": 3320,
+  "limits": [
+    "Découpage musical indicatif ; CORO sans paroles conservé en instruction, sans inventer de réponse.",
+    "Orthographe, accents, répétitions et coquilles du texte source conservés.",
+    "Attributions du recueil et des titres conservées ; droits des compositions non vérifiés.",
+    "Aucune traduction du recueil reprise."
+  ]
+}

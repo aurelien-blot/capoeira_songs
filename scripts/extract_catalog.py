@@ -1,4 +1,4 @@
-"""Local-only, layout-aware extraction. Never downloads or publishes source material."""
+"""Layout-aware extraction from supplied documents. Never downloads source material."""
 from pathlib import Path
 import argparse, hashlib, json, re, unicodedata
 import pdfplumber
@@ -60,7 +60,7 @@ def extract(path, profile):
             return
         finish()
         current={'title':text,'type':genre,'tags':['Recueils personnels'], 'author':'', 'source':attribution,
-                 'rights':'Droits non vérifiés — usage local ; aucune qualification automatique de domaine public.',
+                 'rights':'Droits des compositions non vérifiés ; aucune qualification automatique de domaine public. Attribution du recueil conservée.',
                  'editable':False,'demo':False,'reference':False,'localCatalog':True,'sections':[],
                  'pages':[page], '_source':[], 'attribution':attribution,
                  'extractionNote':'Texte source conservé ; découpage musical issu de la mise en page, non relu intégralement.',
@@ -171,7 +171,7 @@ def build(source_dir,output):
         songs=[s for s in songs if not s['id'].startswith('local-compendium-')]
         for s in supplied:
             if re.search('parabens|anniversaire',key(s['title'])):continue
-            s=dict(s);s['localCatalog']=True;s['editable']=False;s['rights']='Droits non vérifiés — usage local.'
+            s=dict(s);s['localCatalog']=True;s['editable']=False;s['rights']='Droits des compositions non vérifiés. Attribution conservée.'
             s['sourceText']='\n'.join(p['text'] for p in s['sections'])
             s['sections']=[dict(p,translations={}) for p in s['sections']]
             songs.append(s)

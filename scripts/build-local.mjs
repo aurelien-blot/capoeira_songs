@@ -10,7 +10,7 @@ export function buildLocalCatalog(){
   const source=resolve(root,process.env.CAPOEIRA_SOURCES||config.sources||'private/sources');
   const output=resolve(root,'src/generated');
   const files=existsSync(source)?readdirSync(source).filter(f=>/\.(pdf|json)$/i.test(f)).sort():[];
-  if(!files.length){console.log('Recueils locaux absents : catalogue de base uniquement.');return {status:'missing'};}
+  if(!files.length){console.log('Utilisation du catalogue livré avec le dépôt.');return {status:'bundled'};}
   const hash=createHash('sha256').update(readFileSync(resolve(root,'scripts/extract_catalog.py')));
   for(const file of files)hash.update(file).update(readFileSync(resolve(source,file)));
   const fingerprint=hash.digest('hex'),stamp=resolve(output,'fingerprint');

@@ -37,27 +37,25 @@ Palette verte, jaune et bleue, 41 chants traditionnels intégrés, dont 27 nouve
 
 ## v0.5.1 — import de recueils personnels
 
-Réglages → Ajouter un recueil : choisir un fichier JSON de format `capoeira-songs-collection`, version 1, contenant un tableau `songs` conforme au modèle. L'import ne remplace pas les notes, statuts, favoris, groupes ou chants existants. Les identifiants déjà présents et les paroles identiques après normalisation sont ignorés ; les versions de même titre restent distinctes. Les genres Samba de roda et Maculelê sont disponibles. Le fichier extrait du *Capoeira Song Compendium*, Mathew Brigham (Espaguete), mai 2006, fourni par l'utilisateur, est destiné à l'import local et n'est pas redistribué avec le dépôt. Le recueil demande une distribution gratuite sans exploitation commerciale. L'import ne crée pas de traductions artificielles.
-# Recueils locaux automatiques (0.6.0)
+Réglages → Ajouter un recueil : choisir un fichier JSON de format `capoeira-songs-collection`, version 1, contenant un tableau `songs` conforme au modèle. L'import ne remplace pas les notes, statuts, favoris, groupes ou chants existants. Les identifiants déjà présents et les paroles identiques après normalisation sont ignorés ; les versions de même titre restent distinctes. Les genres Samba de roda et Maculelê sont disponibles. Le contenu portugais extrait du Compendium fourni par l'utilisateur est désormais intégré au catalogue livré avec le dépôt. Le recueil demande une distribution gratuite sans exploitation commerciale. L'import ne crée pas de traductions artificielles.
+# Catalogue livré automatiquement (0.6.1)
 
-Le dépôt est public. Les PDF fournis, le JSON extrait et les paroles générées
-restent sur l'ordinateur : `private/` et `src/generated/` sont ignorés par Git.
-Le code d'extraction et de migration est publié, pas ces contenus. Aucun droit
-sur une composition n'est déduit de son appartenance au répertoire de capoeira.
+Le catalogue de paroles portugaises extrait des pièces jointes est publié dans
+`src/generated/catalog.json`, à la demande de l'utilisateur. Le rapport est dans
+`src/generated/report.json`. Le dépôt est public ; les droits des compositions
+restent non vérifiés et aucune qualification de domaine public n'est attribuée.
+Les PDF originaux, configurations et fichiers personnels restent ignorés par Git.
 
-Sur l'installation préparée, le BAT reconstruit automatiquement le catalogue
-depuis les documents présents dans `private/sources/`, puis ouvre l'application.
-Il n'y a aucun import à effectuer dans l'interface. Le serveur Node effectue
-aussi cette préparation au démarrage. Les fichiers inchangés ne sont pas retraités.
-L'origine du navigateur reste `http://localhost:5173` pour conserver les données.
+Le BAT récupère le catalogue avec la mise à jour de `main`. Aucun import manuel,
+PDF ni Python n'est nécessaire sur une nouvelle installation pour lire les chants.
+Le catalogue s'ajoute automatiquement aux données du navigateur. L'origine reste
+`http://localhost:5173` pour conserver les favoris et les notes.
 
-Le traitement utilise Python 3 et `pdfplumber` (`python -m pip install pdfplumber`).
-Le chemin Python peut être configuré par `CAPOEIRA_PYTHON` ou par le fichier local
-ignoré `private/local-config.json`, avec les champs `python` et `sources`.
-Le répertoire des sources peut aussi être donné par `CAPOEIRA_SOURCES`.
-Les chemins locaux de l'installation préparée ne sont pas inscrits dans Git.
-Une nouvelle machine doit disposer des documents et de cette dépendance : un
-simple clone public ne peut pas récupérer des pièces jointes privées de ChatGPT.
+La régénération depuis les PDF reste facultative : elle se déclenche uniquement
+si les documents existent dans `private/sources/`. Elle requiert Python 3 et
+`pdfplumber` (`python -m pip install pdfplumber`). `CAPOEIRA_PYTHON` ou le fichier
+ignoré `private/local-config.json` permettent de préciser `python` et `sources`.
+`CAPOEIRA_SOURCES` permet aussi de choisir le dossier des documents.
 
 Sources reconnues :
 
@@ -91,12 +89,12 @@ si une extraction ultérieure change leur identifiant, pour ne perdre aucune don
 doublons, variantes de titre, exclusions et lignes non affectées, par document.
 Les nombres désignent des versions de texte, pas un nombre certifié d'œuvres.
 L'absence d'un document est indiquée dans ce rapport. Sans aucun document local,
-le catalogue de base reste disponible ; avec des documents mais sans extracteur
+le catalogue livré reste disponible ; avec des documents mais sans extracteur
 fonctionnel, le lancement signale l'erreur au lieu de prétendre les avoir intégrés.
 
 Vérification : `npm test` et `python -m unittest discover -s tests -p test_extraction.py`.
 Les tests utilisent des textes synthétiques. Un contrôle supplémentaire du corpus
-réel s'exécute lorsque les données locales sont présentes, sans les publier.
+réel vérifie aussi les données livrées.
 
 Mesure sur les pièces jointes traitées le 30 novembre 2026 :
 

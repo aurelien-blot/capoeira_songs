@@ -3,5 +3,7 @@ node_modules/
 .DS_Store
 coverage/
 private/
-src/generated/
+src/generated/*
+!src/generated/catalog.json
+!src/generated/report.json
 __pycache__/

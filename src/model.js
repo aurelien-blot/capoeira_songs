@@ -1,5 +1,5 @@
 export const LANGUAGES={fr:'Français',en:'English',es:'Español',pt:'Português',de:'Deutsch',it:'Italiano',nl:'Nederlands',pl:'Polski',ja:'日本語',ko:'한국어',zh:'中文',ar:'العربية',ru:'Русский'};
-export const TYPES={ladainha:'Ladainha',corrido:'Corrido',quadra:'Quadra',chula:'Chula',louvacao:'Louvação',other:'Autre'};
+export const TYPES={ladainha:'Ladainha',corrido:'Corrido',quadra:'Quadra',chula:'Chula',louvacao:'Louvação',samba:'Samba de roda',maculele:'Maculelê',other:'Autre'};
 export const FLAGS={learn:'À apprendre',review:'À revoir',known:'Maîtrisé'};
 export const SECTION_TYPES={verse:'Couplet',chorus:'Chœur',intro:'Introduction'};
 export const uid=()=>globalThis.crypto?.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2);
@@ -21,10 +21,34 @@ export function setFlag(map,id,flag){if(Object.hasOwn(FLAGS,flag))map[id]=flag;e
 export function normalizeBackup(input){if(!input||input.version!==1||!Array.isArray(input.songs)||!input.songs.every(validSong)||new Set(input.songs.map(s=>s.id)).size!==input.songs.length)throw Error('Fichier incompatible ou chansons invalides.');const ids=new Set(input.songs.map(s=>s.id));const safeFlags=(obj,allowed)=>Object.fromEntries(Object.entries(obj||{}).filter(([k,v])=>allowed.has(k)&&Object.hasOwn(FLAGS,v)));const flags=safeFlags(input.flags,ids);const legacy=input.sectionFlags||{};for(const song of input.songs){if(Object.hasOwn(flags,song.id))continue;const values=song.sections.map(p=>Object.hasOwn(legacy,song.id+':'+p.id)?legacy[song.id+':'+p.id]:null);if(values.includes('learn'))flags[song.id]='learn';else if(values.includes('review'))flags[song.id]='review';else if(values.length&&values.every(v=>v==='known'))flags[song.id]='known';}return {version:1,language:Object.hasOwn(LANGUAGES,input.language)?input.language:'fr',showTranslation:!!input.showTranslation,songs:input.songs,favorites:Array.isArray(input.favorites)?input.favorites.filter(x=>ids.has(x)):[],flags,ratings:normalizeRatings(input.ratings,ids),groups:(Array.isArray(input.groups)?input.groups:[]).filter(g=>g&&typeof g.id==='string'&&typeof g.name==='string'&&typeof g.code==='string'&&Array.isArray(g.songIds)).map(g=>({...g,songIds:g.songIds.filter(x=>ids.has(x))}))};}
 
 // Count section types independently. Repeated chorus text keeps the original chorus number.
-export function sectionLabels(sections){const counts={verse:0,chorus:0,intro:0};const choruses=new Map();return sections.map(p=>{if(p.type==='chorus'){const key=String(p.text??'').normalize('NFC').trim().replace(/\s+/g,' ').toLocaleLowerCase('pt');if(!choruses.has(key))choruses.set(key,++counts.chorus);return 'Chœur '+choruses.get(key);}return SECTION_TYPES[p.type]+' '+(++counts[p.type]);});}
+export function sectionLabels(sections){const counts={verse:0,chorus:0,intro:0};const choruses=new Map();return sections.map(p=>{if(p.type==='chorus'){const key=norm(p.text).replace(/[^\p{L}\p{N}]+/gu,' ').trim();if(!choruses.has(key))choruses.set(key,++counts.chorus);return 'Chœur '+choruses.get(key);}return SECTION_TYPES[p.type]+' '+(++counts[p.type]);});}
 
 // One personal rating per song and local calendar month. No fabricated votes.
 export function monthKey(date=new Date()){return date.getFullYear()+'-'+String(date.getMonth()+1).padStart(2,'0');}
 export function normalizeRatings(raw,ids){const result={};for(const [month,items] of Object.entries(raw||{})){if(!/^\d{4}-(0[1-9]|1[0-2])$/.test(month)||!items||typeof items!=='object'||Array.isArray(items))continue;const entries=Object.entries(items).filter(([id,value])=>ids.has(id)&&Number.isInteger(value?.value)&&value.value>=1&&value.value<=5&&typeof value.at==='string'&&Number.isFinite(Date.parse(value.at)));if(entries.length)result[month]=Object.fromEntries(entries);}return result;}
 export function rateSong(state,id,value,date=new Date()){if(!state.songs.some(s=>s.id===id&&!s.reference&&!s.demo)||!Number.isInteger(value)||value<0||value>5)return false;const key=monthKey(date);state.ratings??={};state.ratings[key]??={};if(value===0)delete state.ratings[key][id];else state.ratings[key][id]={value,at:date.toISOString()};return true;}
 export function monthlyTop(state,date=new Date()){const ratings=state.ratings?.[monthKey(date)]||{};return state.songs.filter(s=>!s.reference&&!s.demo&&ratings[s.id]).map(s=>({song:s,...ratings[s.id]})).sort((a,b)=>b.value-a.value||b.at.localeCompare(a.at)||a.song.title.localeCompare(b.song.title,'pt')).slice(0,5);}
+
+/** Add a song collection without modifying personal notes, groups, ratings or existing lyrics. */
+export function mergeSongCollection(state,collection){
+  if(collection?.format!=='capoeira-songs-collection'||collection.version!==1||!Array.isArray(collection.songs)||collection.songs.length>5000||!collection.songs.length)throw Error('Recueil JSON incompatible.');
+  if(collection.songs.some(s=>!validSong(s)||s.reference||s.demo||!s.sections.length||s.sections.some(p=>!p.text.trim())))throw Error('Le recueil contient un chant incomplet ou invalide.');
+  const key=x=>norm(x).replace(/[^\p{L}\p{N}]+/gu,' ').trim();
+  const fingerprint=s=>key(s.sections.map(p=>p.text).join(' '));
+  const songs=[...state.songs],ids=new Set(songs.map(s=>s.id));
+  const texts=new Set(songs.filter(s=>!s.reference&&!s.demo).map(fingerprint));
+  const names=new Set(songs.filter(s=>!s.reference&&!s.demo).flatMap(s=>[s.title,...(Array.isArray(s.aliases)?s.aliases:[])].map(key)));
+  let added=0,skipped=0,variants=0;
+  for(const item of collection.songs){
+    const s=structuredClone(item),fp=fingerprint(s);
+    if(ids.has(s.id)||texts.has(fp)){skipped++;continue;}
+    const titleKey=key(s.title);
+    if(names.has(titleKey)){
+      s.aliases=[...new Set([s.title,...(Array.isArray(s.aliases)?s.aliases:[])])];
+      s.title+=' — version '+(s.imported?'Compendium':'importée');
+      variants++;
+    }
+    songs.push(s);ids.add(s.id);texts.add(fp);names.add(titleKey);added++;
+  }
+  return {state:{...state,songs},added,skipped,variants};
+}

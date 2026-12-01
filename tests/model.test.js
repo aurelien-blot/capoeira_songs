@@ -19,3 +19,22 @@ import {monthKey,rateSong,monthlyTop} from '../src/model.js';
 test('notes mensuelles : mise à jour, suppression, top 5 et isolation du mois',()=>{const s=mergeTraditional(initialState());const songs=s.songs.filter(x=>x.traditional).slice(0,6);const d=new Date(2026,10,15,12);songs.forEach((x,i)=>rateSong(s,x.id,i===0?5:3,d));assert.equal(monthKey(d),'2026-11');assert.equal(monthlyTop(s,d).length,5);assert.equal(monthlyTop(s,d)[0].song.id,songs[0].id);assert.equal(monthlyTop(s,new Date(2026,11,1)).length,0);assert.equal(rateSong(s,songs[0].id,6,d),false);rateSong(s,songs[0].id,0,d);assert.ok(!monthlyTop(s,d).some(x=>x.song.id===songs[0].id));assert.deepEqual(normalizeBackup(JSON.parse(JSON.stringify(s))).ratings,s.ratings);});
 
 test('fresh catalogue has only complete readable songs; legacy favorites preserved',()=>{const fresh=mergeTraditional(initialState());assert.equal(fresh.songs.length,TRADITIONAL.length);assert.ok(fresh.songs.every(s=>!s.reference&&!s.demo&&s.sections.length&&s.sections.every(p=>p.text.trim())));const old=initialState();const ref={id:'old-ref',title:'Old reference',type:'corrido',tags:[],sections:[],source:'https://example.org',reference:true,editable:false};old.songs.push(ref,{...ref,id:'unused'});old.favorites=['old-ref'];const next=mergeTraditional(old);assert.ok(next.songs.some(s=>s.id==='old-ref'));assert.ok(!next.songs.some(s=>s.id==='unused'));assert.deepEqual(next.favorites,['old-ref']);});
+
+import {mergeSongCollection} from '../src/model.js';
+test('import recueil non destructif, doublons de paroles, variantes et réimport idempotent',()=>{
+ const s=mergeTraditional(initialState()); const original=s.songs[0];
+ s.favorites=[original.id];s.flags={[original.id]:'learn'};s.groups=[{id:'g',name:'Roda',code:'ABC',songIds:[original.id]}];
+ const exact={...structuredClone(original),id:'import-1'};
+ const variant={...structuredClone(original),id:'import-2',imported:true,sections:[{id:'p1',type:'verse',text:'Outra versão para testar',translations:{}}]};
+ const samba={...structuredClone(variant),id:'import-3',title:'Samba test',type:'samba',sections:[{id:'p1',type:'verse',text:'Outro texto',translations:{}}]};
+ const pack={format:'capoeira-songs-collection',version:1,songs:[exact,variant,samba]};
+ const result=mergeSongCollection(s,pack);
+ assert.equal(result.added,2);assert.equal(result.skipped,1);assert.equal(result.variants,1);
+ assert.deepEqual(result.state.favorites,s.favorites);assert.deepEqual(result.state.flags,s.flags);assert.deepEqual(result.state.groups,s.groups);
+ assert.equal(mergeSongCollection(result.state,pack).added,0);
+ assert.equal(normalizeBackup(result.state).songs.length,result.state.songs.length);
+ assert.throws(()=>mergeSongCollection(s,{...pack,songs:[{...samba,sections:[]}]}));
+});
+test('les variations de ponctuation et accents ne créent pas un nouveau numéro de chœur',()=>{
+ assert.deepEqual(sectionLabels([{type:'chorus',text:'Adão, Adão?'},{type:'chorus',text:'Adão Adão'},{type:'chorus',text:'Adão'}]),['Chœur 1','Chœur 1','Chœur 2']);
+});

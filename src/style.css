@@ -3,3 +3,6 @@
 @media(max-width:800px){.topbar{position:relative;backdrop-filter:none;background:#101319}.topbar nav{position:fixed;bottom:0;top:auto;left:0;right:0}.app-footer{display:none}}
 
 .song-status{display:flex;flex-direction:column;gap:4px;font-size:11px;color:var(--muted);min-width:145px}.song-status select{padding:9px 12px;min-height:42px;color:var(--text)}.detail-actions{align-items:flex-end}
+
+.rating-control{display:flex;flex-direction:column;gap:4px}.rating-label{font-size:11px;color:var(--muted);font-weight:650}.stars{display:flex;align-items:center;gap:2px;flex-wrap:wrap}.rate-star{color:#a8b0bd;font-size:25px;min-height:38px;min-width:32px;padding:0;background:transparent;border:0}.rate-star.filled,.rate-star:hover,.rating-score{color:#ffce71}.rating-value{font-size:11px;color:var(--muted);padding:0 5px}.rating-clear{padding:4px;min-height:28px;background:transparent;color:var(--muted)}.monthly-panel h2{margin-bottom:10px}.provenance summary{cursor:pointer;color:var(--muted);font-size:12px}.provenance p{padding-top:5px}
+@media(max-width:800px){.rating-control{width:100%}.discover{display:flex;order:1}.workspace{display:flex;flex-direction:column}.catalog-main,.discover{width:100%}.discover .pulse-panel,.discover .quick-panel:not(.monthly-panel){display:none}}

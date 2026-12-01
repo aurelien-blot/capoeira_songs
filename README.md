@@ -22,3 +22,7 @@ Refonte sombre : navigation horizontale, répertoire en liste, recherche dans le
 ## v0.3.1
 
 Les couplets et chœurs sont numérotés indépendamment ; les répétitions d'un même chœur gardent le même numéro. Un seul statut d'apprentissage par chanson, accessible dans l'en-tête. Les statuts de section anciens sont migrés vers le chant si aucun statut global n'existe : à apprendre prioritaire, puis à revoir, maîtrisé uniquement si toutes les sections étaient maîtrisées.
+
+## v0.4.0
+
+Top 5 personnel du mois : notes de 1 à 5, une note par chanson et par mois local, modifiable et supprimable ; classement par note décroissante puis date. Aucun vote fictif. Les données sont locales et incluses dans les sauvegardes. Les titres sans paroles restent dans les données mais sont cachés du catalogue et les liens externes de lecture supprimés. Cinq versions de plus classées domaine public par leurs sources, soit 14 versions traditionnelles intégrées ; traductions indicatives FR/EN/ES. Une qualification juridique indépendante et une validation musicale restent à faire.

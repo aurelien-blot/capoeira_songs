@@ -1025,4 +1025,490 @@ export const TRADITIONAL = [
     "notes": "Ladainha suivie de louvação ; le dernier passage est un échange soliste/chœur."
   }
 ];
+TRADITIONAL.push(...[
+  {
+    "id": "ref-ae-mire-mire",
+    "title": "Aé Miré Miré",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Angola",
+      "Spiritualité"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "chorus",
+        "text": "Aé Miré Miré",
+        "translations": {
+          "fr": "Aé Miré Miré",
+          "en": "Aé Miré Miré",
+          "es": "Aé Miré Miré"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Aé Miré Miré",
+        "translations": {
+          "fr": "Aé Miré Miré",
+          "en": "Aé Miré Miré",
+          "es": "Aé Miré Miré"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "É de Babá Olorum\nMas Aé Miré Miré\nÉ de Babá\nÉ de Luanda ô Aé Miré Miré",
+        "translations": {
+          "fr": "C’est de Babá Olorum\nMais Aé Miré Miré\nC’est de Babá\nC’est de Luanda, ô Aé Miré Miré",
+          "en": "It comes from Babá Olorum\nBut Aé Miré Miré\nIt comes from Babá\nIt comes from Luanda, oh Aé Miré Miré",
+          "es": "Es de Babá Olorum\nPero Aé Miré Miré\nEs de Babá\nEs de Luanda, oh Aé Miré Miré"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "verse",
+        "text": "Aé Miré Miré É de Babá\nMas Olorum\nMas Aé Miré Miré\nÉ de Babá\nÉ de Luanda ô Aé Miré Miré",
+        "translations": {
+          "fr": "Aé Miré Miré, c’est de Babá\nMais Olorum\nMais Aé Miré Miré\nC’est de Babá\nC’est de Luanda, ô Aé Miré Miré",
+          "en": "Aé Miré Miré, from Babá\nBut Olorum\nBut Aé Miré Miré\nFrom Babá\nFrom Luanda, oh Aé Miré Miré",
+          "es": "Aé Miré Miré, es de Babá\nPero Olorum\nPero Aé Miré Miré\nEs de Babá\nEs de Luanda, oh Aé Miré Miré"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "chorus",
+        "text": "Aé Miré Miré",
+        "translations": {
+          "fr": "Aé Miré Miré",
+          "en": "Aé Miré Miré",
+          "es": "Aé Miré Miré"
+        }
+      }
+    ],
+    "source": "https://capoeirasongbook.wordpress.com/2013/04/08/ae-mire-mire/",
+    "sources": [
+      {
+        "name": "CapoeiraSongBook — classement domaine public",
+        "url": "https://capoeirasongbook.wordpress.com/2013/04/08/ae-mire-mire/"
+      }
+    ],
+    "rights": "Domaine public selon la source ; statut juridique indépendant non certifié.",
+    "author": "Tradition orale",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives ; découpage de pratique à valider.",
+    "notes": "Les termes Babá, Olorum et Aé Miré Miré sont conservés ; alternance de pratique indicative."
+  },
+  {
+    "id": "ref-quebra-gereba",
+    "title": "Quebra Gereba",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "São Bento Grande"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Oia quebra, Gereba",
+        "translations": {
+          "fr": "Regarde, brise, Gereba",
+          "en": "Look, break, Gereba",
+          "es": "Mira, rompe, Gereba"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Oia quebra, oia quebra",
+        "translations": {
+          "fr": "Regarde, brise, regarde, brise",
+          "en": "Look, break, look, break",
+          "es": "Mira, rompe, mira, rompe"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Eu quero ver quebrar",
+        "translations": {
+          "fr": "Je veux voir briser",
+          "en": "I want to see it break",
+          "es": "Quiero ver romper"
+        }
+      },
+      {
+        "id": "p6",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      },
+      {
+        "id": "p7",
+        "type": "verse",
+        "text": "Oia quebra daí",
+        "translations": {
+          "fr": "Regarde, brise de là",
+          "en": "Look, break from there",
+          "es": "Mira, rompe desde ahí"
+        }
+      },
+      {
+        "id": "p8",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      },
+      {
+        "id": "p9",
+        "type": "verse",
+        "text": "Oia quebra de lá",
+        "translations": {
+          "fr": "Regarde, brise de là-bas",
+          "en": "Look, break from over there",
+          "es": "Mira, rompe desde allá"
+        }
+      },
+      {
+        "id": "p10",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      },
+      {
+        "id": "p11",
+        "type": "verse",
+        "text": "Vou quebrar tudo hoje",
+        "translations": {
+          "fr": "Je vais tout briser aujourd’hui",
+          "en": "I'll break everything today",
+          "es": "Hoy voy a romper todo"
+        }
+      },
+      {
+        "id": "p12",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      },
+      {
+        "id": "p13",
+        "type": "verse",
+        "text": "Amanhã quem que quebra",
+        "translations": {
+          "fr": "Demain, qui brisera ?",
+          "en": "Who will break tomorrow?",
+          "es": "¿Quién romperá mañana?"
+        }
+      },
+      {
+        "id": "p14",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      },
+      {
+        "id": "p15",
+        "type": "verse",
+        "text": "Oia quebra Gereba",
+        "translations": {
+          "fr": "Regarde, brise, Gereba",
+          "en": "Look, break, Gereba",
+          "es": "Mira, rompe, Gereba"
+        }
+      },
+      {
+        "id": "p16",
+        "type": "chorus",
+        "text": "Quebra",
+        "translations": {
+          "fr": "Brise",
+          "en": "Break",
+          "es": "Rompe"
+        }
+      }
+    ],
+    "source": "https://capoeirasongbook.wordpress.com/2012/05/10/quebra-gereba/",
+    "sources": [
+      {
+        "name": "CapoeiraSongBook — classement domaine public",
+        "url": "https://capoeirasongbook.wordpress.com/2012/05/10/quebra-gereba/"
+      }
+    ],
+    "rights": "Domaine public selon la source ; statut juridique indépendant non certifié.",
+    "author": "Tradition orale",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives ; découpage de pratique à valider.",
+    "notes": "Réponse répétée après chaque appel."
+  },
+  {
+    "id": "ref-besouro-tava-dormindo",
+    "title": "Besouro Tava Dormindo",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Figures historiques",
+      "Besouro"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "intro",
+        "text": "Iê!",
+        "translations": {
+          "fr": "Iê !",
+          "en": "Iê!",
+          "es": "¡Iê!"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "verse",
+        "text": "Besouro tava dormindo\nAcordou com dor de dente\nDando tapa em Baraúna\nPensando que era o tenente",
+        "translations": {
+          "fr": "Besouro était endormi\nIl s’est réveillé avec une rage de dents\nFrappant Baraúna de la paume\nLe prenant pour le lieutenant",
+          "en": "Besouro was asleep\nHe woke up with a toothache\nSlapping Baraúna\nThinking it was the lieutenant",
+          "es": "Besouro estaba dormido\nDespertó con dolor de muelas\nDando palmadas a Baraúna\nCreyendo que era el teniente"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Correu na porta do fundo\nSaiu na porta de frente\nNinguém segura Besouro\nQuando tá com dor de dente",
+        "translations": {
+          "fr": "Il a couru vers la porte arrière\nIl est sorti par la porte de devant\nPersonne ne retient Besouro\nQuand il a mal aux dents",
+          "en": "He ran to the back door\nHe went out the front door\nNo one can restrain Besouro\nWhen he has a toothache",
+          "es": "Corrió hacia la puerta trasera\nSalió por la puerta delantera\nNadie detiene a Besouro\nCuando le duelen las muelas"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "verse",
+        "text": "Besouro quando morreu\nAbriu a boca e falou\nMeu filho nunca apanhe\nQue seu pai nunca apanhou\nCamará",
+        "translations": {
+          "fr": "Quand Besouro est mort\nIl a ouvert la bouche et parlé\nMon fils, ne te laisse jamais frapper\nCar ton père ne s’est jamais laissé battre\nCamarade",
+          "en": "When Besouro died\nHe opened his mouth and spoke\nMy son, never let yourself be beaten\nFor your father was never beaten\nComrade",
+          "es": "Cuando murió Besouro\nAbrió la boca y habló\nHijo mío, nunca te dejes golpear\nPorque tu padre nunca fue golpeado\nCamarada"
+        }
+      }
+    ],
+    "source": "https://capoeira-songs.com/chansons/besouro-tava-dormindo/",
+    "sources": [
+      {
+        "name": "Capoeira Songs — auteur indiqué domaine public",
+        "url": "https://capoeira-songs.com/chansons/besouro-tava-dormindo/"
+      }
+    ],
+    "rights": "Domaine public selon la source ; statut juridique indépendant non certifié.",
+    "author": "Tradition orale",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives ; découpage de pratique à valider.",
+    "notes": "La source ne distingue pas de réponse chorale ; ne pas inventer de chœur."
+  },
+  {
+    "id": "ref-caminhando-pela-rua",
+    "title": "Caminhando pela Rua",
+    "type": "chula",
+    "tags": [
+      "Tradition orale",
+      "Nature",
+      "São Bento"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Caminhando pela rua\nUma cobra me mordeu\nMeu veneno era mais forte\nFoi a cobra quem morreu",
+        "translations": {
+          "fr": "En marchant dans la rue\nUn serpent m’a mordu\nMon venin était plus puissant\nC’est le serpent qui est mort",
+          "en": "Walking along the street\nA snake bit me\nMy venom was stronger\nIt was the snake that died",
+          "es": "Caminando por la calle\nUna serpiente me mordió\nMi veneno era más fuerte\nFue la serpiente la que murió"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "verse",
+        "text": "Essa cobra me morde",
+        "translations": {
+          "fr": "Ce serpent me mord",
+          "en": "This snake bites me",
+          "es": "Esta serpiente me muerde"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "chorus",
+        "text": "Sinhô São Bento",
+        "translations": {
+          "fr": "Seigneur saint Benoît",
+          "en": "Lord Saint Benedict",
+          "es": "Señor san Benito"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "verse",
+        "text": "Olha a cobra danada",
+        "translations": {
+          "fr": "Regarde ce maudit serpent",
+          "en": "Look at that wicked snake",
+          "es": "Mira esa serpiente endiablada"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "chorus",
+        "text": "Sinhô São Bento",
+        "translations": {
+          "fr": "Seigneur saint Benoît",
+          "en": "Lord Saint Benedict",
+          "es": "Señor san Benito"
+        }
+      }
+    ],
+    "source": "https://capoeira-songs.com/chansons/caminhando-pela-rua/",
+    "sources": [
+      {
+        "name": "Capoeira Songs — auteur indiqué domaine public",
+        "url": "https://capoeira-songs.com/chansons/caminhando-pela-rua/"
+      }
+    ],
+    "rights": "Domaine public selon la source ; statut juridique indépendant non certifié.",
+    "author": "Tradition orale",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives ; découpage de pratique à valider.",
+    "notes": "Réponse São Bento indiquée comme chœur dans ce découpage de pratique."
+  },
+  {
+    "id": "ref-quem-vem-la",
+    "title": "Quem Vem Lá",
+    "type": "corrido",
+    "tags": [
+      "Tradition orale",
+      "Salutation",
+      "Roda & jeu"
+    ],
+    "sections": [
+      {
+        "id": "p1",
+        "type": "verse",
+        "text": "Quem vem lá",
+        "translations": {
+          "fr": "Qui arrive ?",
+          "en": "Who is coming?",
+          "es": "¿Quién viene?"
+        }
+      },
+      {
+        "id": "p2",
+        "type": "chorus",
+        "text": "Sou eu",
+        "translations": {
+          "fr": "C’est moi",
+          "en": "It’s me",
+          "es": "Soy yo"
+        }
+      },
+      {
+        "id": "p3",
+        "type": "verse",
+        "text": "Quem vem lá",
+        "translations": {
+          "fr": "Qui arrive ?",
+          "en": "Who is coming?",
+          "es": "¿Quién viene?"
+        }
+      },
+      {
+        "id": "p4",
+        "type": "chorus",
+        "text": "Sou eu",
+        "translations": {
+          "fr": "C’est moi",
+          "en": "It’s me",
+          "es": "Soy yo"
+        }
+      },
+      {
+        "id": "p5",
+        "type": "verse",
+        "text": "Quem vem lá é o meu mestre\nVem chegando devagar\nNo balanço do berimbau\nNo canto do mar\nCamará",
+        "translations": {
+          "fr": "Celui qui arrive est mon mestre\nIl s’approche doucement\nAu balancement du berimbau\nAu chant de la mer\nCamarade",
+          "en": "The one coming is my mestre\nHe approaches slowly\nTo the sway of the berimbau\nTo the song of the sea\nComrade",
+          "es": "Quien viene es mi mestre\nSe acerca despacio\nAl vaivén del berimbau\nAl canto del mar\nCamarada"
+        }
+      }
+    ],
+    "source": "https://capoeira-songs.com/chansons/quem-vem-la/",
+    "sources": [
+      {
+        "name": "Capoeira Songs — auteur indiqué domaine public",
+        "url": "https://capoeira-songs.com/chansons/quem-vem-la/"
+      }
+    ],
+    "rights": "Domaine public selon la source ; statut juridique indépendant non certifié.",
+    "author": "Tradition orale",
+    "reference": false,
+    "editable": false,
+    "demo": false,
+    "traditional": true,
+    "translationNote": "Traductions originales indicatives ; découpage de pratique à valider.",
+    "notes": "Version de la source ; le chant connaît de nombreuses variantes."
+  }
+]);
 export function mergeCatalog(state){const merged=mergeReferences(state);const byId=new Map(merged.songs.map(s=>[s.id,s]));for(const song of TRADITIONAL){const old=byId.get(song.id);if(!old||old.reference||old.traditional&&!old.editable){byId.set(song.id,structuredClone(song));}}return {...merged,songs:[...byId.values()]};}

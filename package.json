@@ -1,12 +1,13 @@
 {
   "name": "capoeira-songs",
-  "version": "0.5.1",
+  "version": "0.6.0",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "node server.mjs",
     "start": "node server.mjs",
-    "test": "node --test"
+    "test": "node --test",
+    "catalog:build": "node scripts/build-local.mjs"
   },
   "engines": {
     "node": ">=20"

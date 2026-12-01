@@ -18,6 +18,9 @@ try {
     Write-Host '[2/5] Updating main...'
     & $git pull --ff-only origin main
     if ($LASTEXITCODE -ne 0) { throw 'Git pull failed. Local changes were not forcibly overwritten.' }
+    Write-Host 'Preparing local song catalogue automatically...'
+    & $node scripts/build-local.mjs
+    if ($LASTEXITCODE -ne 0) { throw 'Local catalogue generation failed. Existing songs and browser data were not overwritten.' }
     Write-Host '[3/5] Locating Chrome...'
     $chrome = $null
     $cmd = Get-Command chrome.exe -ErrorAction SilentlyContinue
@@ -42,7 +45,7 @@ try {
     Write-Host '[4/5] Starting local server...'
     if (-not (Check-Server)) {
         $env:PORT = '5173'
-        $server = Start-Process -FilePath $node -ArgumentList 'server.mjs' -WorkingDirectory (Get-Location).Path -PassThru
+        $server = Start-Process -FilePath $node -ArgumentList 'server.mjs' -WorkingDirectory (Get-Location).Path -WindowStyle Hidden -PassThru
         $ready = $false
         for ($i = 0; $i -lt 40; $i++) {
             Start-Sleep -Milliseconds 500

@@ -38,3 +38,82 @@ Palette verte, jaune et bleue, 41 chants traditionnels intégrés, dont 27 nouve
 ## v0.5.1 — import de recueils personnels
 
 Réglages → Ajouter un recueil : choisir un fichier JSON de format `capoeira-songs-collection`, version 1, contenant un tableau `songs` conforme au modèle. L'import ne remplace pas les notes, statuts, favoris, groupes ou chants existants. Les identifiants déjà présents et les paroles identiques après normalisation sont ignorés ; les versions de même titre restent distinctes. Les genres Samba de roda et Maculelê sont disponibles. Le fichier extrait du *Capoeira Song Compendium*, Mathew Brigham (Espaguete), mai 2006, fourni par l'utilisateur, est destiné à l'import local et n'est pas redistribué avec le dépôt. Le recueil demande une distribution gratuite sans exploitation commerciale. L'import ne crée pas de traductions artificielles.
+# Recueils locaux automatiques (0.6.0)
+
+Le dépôt est public. Les PDF fournis, le JSON extrait et les paroles générées
+restent sur l'ordinateur : `private/` et `src/generated/` sont ignorés par Git.
+Le code d'extraction et de migration est publié, pas ces contenus. Aucun droit
+sur une composition n'est déduit de son appartenance au répertoire de capoeira.
+
+Sur l'installation préparée, le BAT reconstruit automatiquement le catalogue
+depuis les documents présents dans `private/sources/`, puis ouvre l'application.
+Il n'y a aucun import à effectuer dans l'interface. Le serveur Node effectue
+aussi cette préparation au démarrage. Les fichiers inchangés ne sont pas retraités.
+L'origine du navigateur reste `http://localhost:5173` pour conserver les données.
+
+Le traitement utilise Python 3 et `pdfplumber` (`python -m pip install pdfplumber`).
+Le chemin Python peut être configuré par `CAPOEIRA_PYTHON` ou par le fichier local
+ignoré `private/local-config.json`, avec les champs `python` et `sources`.
+Le répertoire des sources peut aussi être donné par `CAPOEIRA_SOURCES`.
+Les chemins locaux de l'installation préparée ne sont pas inscrits dans Git.
+Une nouvelle machine doit disposer des documents et de cette dépendance : un
+simple clone public ne peut pas récupérer des pièces jointes privées de ChatGPT.
+
+Sources reconnues :
+
+- `Carnet-chants-Angoleiros-do-Mar-Cherbourg.pdf`
+- `capoeira_songbook.pdf`
+- `basic_list_of_songs.pdf`
+- `Cançao-de-Capoeira.pdf`
+- `capoeira_lyrics.pdf`
+- `Capoeira_Compendium_Portugais.json`, ou, s'il est absent,
+  `Capoeira_Song_Compendium_Version_1.0_International.pdf`.
+
+Les profils d'extraction lisent les colonnes dans l'ordre, repèrent les titres,
+les caractères gras et les mentions CORO. Ils excluent les traductions, les
+annexes de prononciation et les chants d'anniversaire. Le texte portugais extrait
+est conservé dans `sourceText` et consultable dans la fiche. Les mentions CORO
+sans réponse explicite sont conservées comme instructions : aucune réponse
+n'est inventée. Le découpage musical reste indicatif et ne vaut pas une édition
+relue de chaque chant. Les attributions figurant dans les titres sont conservées,
+ainsi que le nom du recueil, les pages et l'empreinte SHA-256 du document.
+Les traductions nouvelles ne sont pas produites par ce traitement.
+
+Les doublons sont comparés sur les paroles complètes, après normalisation Unicode
+NFC et des espaces seulement. Accents, ponctuation et variantes restent distincts.
+Les provenances des doublons sont réunies. La migration est additive : elle garde
+les identifiants existants, favoris, notes personnelles, évaluations mensuelles,
+statuts, groupes et versions éditées. Restaurer une sauvegarde réapplique aussi
+le catalogue local automatiquement. Les anciens chants locaux sont conservés
+si une extraction ultérieure change leur identifiant, pour ne perdre aucune donnée.
+
+`src/generated/report.json` contient les nombres exacts de fiches extraites,
+doublons, variantes de titre, exclusions et lignes non affectées, par document.
+Les nombres désignent des versions de texte, pas un nombre certifié d'œuvres.
+L'absence d'un document est indiquée dans ce rapport. Sans aucun document local,
+le catalogue de base reste disponible ; avec des documents mais sans extracteur
+fonctionnel, le lancement signale l'erreur au lieu de prétendre les avoir intégrés.
+
+Vérification : `npm test` et `python -m unittest discover -s tests -p test_extraction.py`.
+Les tests utilisent des textes synthétiques. Un contrôle supplémentaire du corpus
+réel s'exécute lorsque les données locales sont présentes, sans les publier.
+
+Mesure sur les pièces jointes traitées le 30 novembre 2026 :
+
+| Document | Fiches retenues avant dédoublonnage |
+| --- | ---: |
+| Carnet Angoleiros do Mar Cherbourg | 90 |
+| Capoeira Songbook | 49 |
+| Basic List of Songs | 15 |
+| Canção de Capoeira | 18 |
+| Capoeira Lyrics | 174 |
+| Compendium, PDF de secours | 130 |
+| Total | 476 |
+
+Six fiches d'anniversaire exclues (une par document). Après regroupement de
+19 doublons exacts : 457 versions et 3 320 sections ; 108 fiches partagent un titre
+normalisé avec une fiche antérieure, indicateur non exhaustif de variantes.
+Une version est déjà dans le catalogue de base : 456 ajouts, soit 497 fiches et
+3 546 sections au total. Ces chiffres ne certifient pas une relecture exhaustive
+des chants. Le JSON de l'ancienne conversation n'était pas accessible sur cet
+ordinateur ; sa contribution a été reconstruite à partir du PDF original retrouvé.

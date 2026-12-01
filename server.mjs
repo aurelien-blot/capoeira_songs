@@ -2,6 +2,8 @@ import {createServer} from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {resolve, extname, sep, dirname} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {buildLocalCatalog} from './scripts/build-local.mjs';
+buildLocalCatalog();
 const root=dirname(fileURLToPath(import.meta.url));
 const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.svg':'image/svg+xml'};
 createServer(async(req,res)=>{

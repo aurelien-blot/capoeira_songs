@@ -1,0 +1,936 @@
+{
+  "input": 498,
+  "output": 493,
+  "mergedCount": 5,
+  "normalizedDuplicateGroups": 5,
+  "remainingNormalizedDuplicates": 0,
+  "variantTitleGroups": 69,
+  "changed": [
+    {
+      "id": "local-cherbourg-bd086497e4c2e7b83866",
+      "title": "Boa viagem",
+      "old": 3,
+      "new": 16
+    },
+    {
+      "id": "local-lyrics-fbe9907bd3d81238292b",
+      "title": "Eu Aprendi Capoeira La Na Rampa E No Cais Da Bahia",
+      "old": 7,
+      "new": 7
+    },
+    {
+      "id": "local-compendium-c8ce519e70ed86493524",
+      "title": "Xô xô meu canario",
+      "old": 5,
+      "new": 6
+    }
+  ],
+  "merged": [
+    {
+      "id": "ref-quebra-gereba",
+      "title": "Quebra Gereba",
+      "aliases": [
+        "local-compendium-646caeba62e36f0e39f9"
+      ]
+    },
+    {
+      "id": "local-basic-1b3525836d59e8a44f9e",
+      "title": "Boa Viagem",
+      "aliases": [
+        "local-lyrics-c21ddbd84a9a4f61a8b1"
+      ]
+    },
+    {
+      "id": "local-lyrics-15466cf02835a10e7760",
+      "title": "Devagar, devagar",
+      "aliases": [
+        "local-compendium-6f9f5b5da6262868a01c"
+      ]
+    },
+    {
+      "id": "local-lyrics-759f9932c9c643e3ee72",
+      "title": "Moleque é tu",
+      "aliases": [
+        "local-compendium-33c3a316d8e49b5bd7df"
+      ]
+    },
+    {
+      "id": "local-lyrics-6ca295c1a6a84aedd7d3",
+      "title": "Xô xô meu canario",
+      "aliases": [
+        "local-compendium-c8ce519e70ed86493524"
+      ]
+    }
+  ],
+  "variants": [
+    {
+      "title": "Paranauê",
+      "ids": [
+        "ref-paranaue",
+        "local-songbook-12e6c64bec51047322e7",
+        "local-lyrics-b56e8f1b8db68136eab4"
+      ],
+      "titles": [
+        "Paranauê",
+        "Paranauê",
+        "Paranauè"
+      ]
+    },
+    {
+      "title": "Marinheiro Só",
+      "ids": [
+        "ref-marinheiro-so",
+        "local-cherbourg-d04ae4dc68753d944f06",
+        "local-songbook-71de2c32d7f0c360692e",
+        "local-basic-aeb9ed25910eb3667078",
+        "local-ginga-4664ad2123e7d7751bbb"
+      ],
+      "titles": [
+        "Marinheiro Só",
+        "Marinheiro só",
+        "Marinheiro só",
+        "Marinheiro só",
+        "Marinheiro só"
+      ]
+    },
+    {
+      "title": "Ai, ai, Aidê",
+      "ids": [
+        "ref-ai-ai-aide",
+        "local-cherbourg-4f9a7ba18632e5b424e1",
+        "local-songbook-1ac093ded889ec9f9632",
+        "local-basic-a31787ae9b1f004b16df",
+        "local-lyrics-9ad7cc68450909ed3497",
+        "local-lyrics-a1e17990043746d7ea50"
+      ],
+      "titles": [
+        "Ai, ai, Aidê",
+        "Ai ai aidê",
+        "Ai ai, Aidê",
+        "Ai ai Aide",
+        "Ai, ai, aidê",
+        "Ai ai, aidê"
+      ]
+    },
+    {
+      "title": "Camugerê",
+      "ids": [
+        "ref-camugere",
+        "local-ginga-d0272c88dd631b59b398",
+        "local-lyrics-0f8519c6c7031248aa3a"
+      ],
+      "titles": [
+        "Camugerê",
+        "Camugerê",
+        "Camugerê"
+      ]
+    },
+    {
+      "title": "Tim-tim-tim Aruandê",
+      "ids": [
+        "ref-tim-tim-tim-aruande",
+        "local-lyrics-848e94c0d543a5ccd01f",
+        "local-compendium-8f278a84138aaf6c64c5"
+      ],
+      "titles": [
+        "Tim-tim-tim Aruandê",
+        "Tim, tim tim Aruandê",
+        "Tim, Tim Tim Aruandê"
+      ]
+    },
+    {
+      "title": "A manteiga derramou",
+      "ids": [
+        "ref-a-manteiga-derramou",
+        "local-cherbourg-95a4fcd2cf68f7bd998b",
+        "local-lyrics-c999f5a4db58d31dfb7c",
+        "local-compendium-8c8d77702564e38b9451"
+      ],
+      "titles": [
+        "A manteiga derramou",
+        "A manteiga derramou",
+        "A Manteiga Derramou",
+        "A Manteiga Derramou"
+      ]
+    },
+    {
+      "title": "A bananeira caiu",
+      "ids": [
+        "ref-a-bananeira-caiu",
+        "local-cherbourg-2eaadf52c39cdd2197ed",
+        "local-compendium-7ef0094f8f8a53e17d64"
+      ],
+      "titles": [
+        "A bananeira caiu",
+        "A bananeira caiu",
+        "A Bananeira Caiu"
+      ]
+    },
+    {
+      "title": "A canoa virou, marinheiro",
+      "ids": [
+        "ref-a-canoa-virou-marinheiro",
+        "local-cherbourg-a4bbb81733a0736cd0ec",
+        "local-ginga-5cb1b362926b2f571a48",
+        "local-lyrics-aa66726ba1ca636e45cd"
+      ],
+      "titles": [
+        "A canoa virou, marinheiro",
+        "A canoa virou, marinheiro",
+        "A canoa virou, marinheiro",
+        "A canoa virou, marinheiro"
+      ]
+    },
+    {
+      "title": "Beira Mar",
+      "ids": [
+        "ref-beira-mar",
+        "local-cherbourg-e4f29611c1557efdf96d",
+        "local-songbook-0b4744205fe9eec0fdc6"
+      ],
+      "titles": [
+        "Beira Mar",
+        "Beira mar",
+        "Beira mar"
+      ]
+    },
+    {
+      "title": "Boa Viagem",
+      "ids": [
+        "ref-boa-viagem",
+        "local-cherbourg-bd086497e4c2e7b83866",
+        "local-basic-1b3525836d59e8a44f9e",
+        "local-ginga-656f49f49dfb2e21a07e"
+      ],
+      "titles": [
+        "Boa Viagem",
+        "Boa viagem",
+        "Boa Viagem",
+        "Boa viagem"
+      ]
+    },
+    {
+      "title": "Avisa meu mano",
+      "ids": [
+        "ref-avisa-meu-mano",
+        "local-lyrics-8dfa84a3af060ee5bf82"
+      ],
+      "titles": [
+        "Avisa meu mano",
+        "Avisa meu mano"
+      ]
+    },
+    {
+      "title": "Ai ai ai ai doutor",
+      "ids": [
+        "ref-ai-ai-ai-ai-doutor",
+        "local-lyrics-4acf8b72711036b82797",
+        "local-lyrics-ac3685c9024ea91a7a3e",
+        "local-lyrics-cf3a93900acb1cf6195e"
+      ],
+      "titles": [
+        "Ai ai ai ai doutor",
+        "Ai ai ai ai doutor",
+        "Ai ai ai ai, doutor",
+        "Aí, ai, ai, ai, Doutor"
+      ]
+    },
+    {
+      "title": "Cobra Malvada",
+      "ids": [
+        "local-cherbourg-381c0ae41053135967e0",
+        "local-lyrics-5adc78749f3cd174f7cd"
+      ],
+      "titles": [
+        "Cobra Malvada",
+        "Cobra Malvada"
+      ]
+    },
+    {
+      "title": "Adão, Adão",
+      "ids": [
+        "local-cherbourg-63f84f62ee1da9655f74",
+        "local-lyrics-f7ad06eb0d6bd929adde",
+        "local-compendium-295fe2ad07d413b15516"
+      ],
+      "titles": [
+        "Adão, Adão",
+        "Adão, Adão",
+        "Adão, Adão"
+      ]
+    },
+    {
+      "title": "Ai ai ai ai",
+      "ids": [
+        "local-cherbourg-5b953fd011275b41ecc5",
+        "local-lyrics-868dcb23fe939d23a2bd",
+        "local-lyrics-a46cf5b51fac85a0c7d4",
+        "local-lyrics-b0c5bf65c0a89bb2a158",
+        "local-lyrics-9f83c9d6148af619fb1c"
+      ],
+      "titles": [
+        "Ai ai ai ai",
+        "Ai ai ai ai",
+        "Ai ai ai ai",
+        "Ai ai ai ai",
+        "Ai ai ai ai"
+      ]
+    },
+    {
+      "title": "Camunjerê",
+      "ids": [
+        "local-cherbourg-c0d5a200daf4363aa2a8",
+        "local-lyrics-4b64937aba07c4a72163"
+      ],
+      "titles": [
+        "Camunjerê",
+        "Camunjerê"
+      ]
+    },
+    {
+      "title": "Canarinho da Alemanha",
+      "ids": [
+        "local-cherbourg-c1e1ec90722030853f61",
+        "local-songbook-0b6f2ac5cf8c0fd19c5c",
+        "local-lyrics-077ce29c4dd62199ded4",
+        "local-compendium-cab9d084bf0c922a8742"
+      ],
+      "titles": [
+        "Canarinho da Alemanha",
+        "Canarinho da Alemanha",
+        "Canarinho da Alemanha",
+        "Canarinho da alemanha"
+      ]
+    },
+    {
+      "title": "Dalila",
+      "ids": [
+        "local-cherbourg-a490269a758d974720d5",
+        "local-songbook-5490252245322db06d99",
+        "local-compendium-56ceaa22945915314df8"
+      ],
+      "titles": [
+        "Dalila",
+        "Dalila",
+        "Dalila"
+      ]
+    },
+    {
+      "title": "Dona Maria como vai você",
+      "ids": [
+        "local-cherbourg-6c7d6916f140d3430b32",
+        "local-songbook-84b9f101bbb5f1c677af",
+        "local-basic-3ee92af04d4066dcb95a",
+        "local-lyrics-0d5765ea7d9f77c6ee42"
+      ],
+      "titles": [
+        "Dona Maria como vai você",
+        "Dona Maria como vai você?",
+        "Dona Maria Como Vai Você",
+        "Dona Maria como vai você?"
+      ]
+    },
+    {
+      "title": "Jogo de dentro, jogo de fora",
+      "ids": [
+        "local-cherbourg-f47babe2d5a8034a125b",
+        "local-lyrics-947dadd998c2f1c131f5",
+        "local-compendium-ef4a33539003498fca91"
+      ],
+      "titles": [
+        "Jogo de dentro, jogo de fora",
+        "Jogo de dentro, jogo de fora",
+        "Jogo de Dentro Jogo De Fora"
+      ]
+    },
+    {
+      "title": "Ô areia",
+      "ids": [
+        "local-cherbourg-04a2eedbcb741dc43c25",
+        "local-songbook-afd4026dc058d7a92655"
+      ],
+      "titles": [
+        "Ô areia",
+        "Ô areia"
+      ]
+    },
+    {
+      "title": "Paraná é",
+      "ids": [
+        "local-cherbourg-4a5dae6c12d321b01108",
+        "local-basic-9bc1302f9acaa7243887",
+        "local-ginga-9d534afca28541a5fdfd",
+        "local-lyrics-a9ae695671cd5713134f",
+        "local-lyrics-44fe1c2c5abfb8b39abd",
+        "local-lyrics-f200c387ac03d8cc6749"
+      ],
+      "titles": [
+        "Paraná é",
+        "Paraná ê",
+        "Paranà ê",
+        "Paraná é",
+        "Paraná é",
+        "Paraná ê"
+      ]
+    },
+    {
+      "title": "Sai sai Catarina",
+      "ids": [
+        "local-cherbourg-77d96ff657d2e711a99c",
+        "local-songbook-c3abadbc4706fb40f2df",
+        "local-lyrics-3ddd92dd7d44d8ec7aa6",
+        "local-compendium-bb4573db2c0484e9e7c2"
+      ],
+      "titles": [
+        "Sai sai Catarina",
+        "Sai sai Catarina",
+        "Sai sai Catarina",
+        "Sai Sai Catarina"
+      ]
+    },
+    {
+      "title": "Um, dois, tres",
+      "ids": [
+        "local-cherbourg-6efbc5e5559fcd1b8ae1",
+        "local-compendium-4d5a96292c169e5c3c27"
+      ],
+      "titles": [
+        "Um, dois, tres",
+        "Um, dois, tres"
+      ]
+    },
+    {
+      "title": "Zum zum zum Capoeira mata um",
+      "ids": [
+        "local-cherbourg-7e86a93629cd2a35c104",
+        "local-lyrics-51326fc30fe7a23eb106"
+      ],
+      "titles": [
+        "Zum zum zum Capoeira mata um",
+        "Zum, zum, zum, Capoeira mata um!"
+      ]
+    },
+    {
+      "title": "Dendê o dendê",
+      "ids": [
+        "local-cherbourg-1b5b2e5c6fb11cd48c48",
+        "local-songbook-45cb6644c8cb4105ce74"
+      ],
+      "titles": [
+        "Dendê o dendê",
+        "Dendê ô dendê"
+      ]
+    },
+    {
+      "title": "Quem vem lá – sou eu",
+      "ids": [
+        "local-cherbourg-e20e168b055b8fbbd641",
+        "local-songbook-85213e479f45430afb05",
+        "local-ginga-8e7576cce3d3e2391290",
+        "local-lyrics-5de94269e6e3d0089740",
+        "local-compendium-bc09796cd4dd0a9e6d93"
+      ],
+      "titles": [
+        "Quem vem lá – sou eu",
+        "Quem vem lá sou eu",
+        "Quem vem lá, sou eu",
+        "Quem vem lá - sou eu",
+        "Quem Vem Lá Sou Eu"
+      ]
+    },
+    {
+      "title": "Tem dendê, tem dendê",
+      "ids": [
+        "local-cherbourg-79b28799d13d6c82a187",
+        "local-compendium-f529a1fcef502e0e5354"
+      ],
+      "titles": [
+        "Tem dendê, tem dendê",
+        "Tem Dende, Tem Dende"
+      ]
+    },
+    {
+      "title": "Você não sabe o valor que a capoeira tem",
+      "ids": [
+        "local-cherbourg-e8550a47560175953ffb",
+        "local-songbook-ef0833df1cb04e1354c6"
+      ],
+      "titles": [
+        "Você não sabe o valor que a capoeira tem",
+        "Você não sabe o valor que a capoeira tem"
+      ]
+    },
+    {
+      "title": "Dona Maria do Camboatá",
+      "ids": [
+        "local-songbook-022822597e1712aeae67",
+        "local-lyrics-ead2702345af0c740642",
+        "local-lyrics-00d27133d462dfbb0743",
+        "local-compendium-e8566a9bc605d2970b66"
+      ],
+      "titles": [
+        "Dona Maria do Camboatá",
+        "Dona maria do camboatá",
+        "Dona Maria do Camboatà",
+        "Dona Maria Do Camboatá"
+      ]
+    },
+    {
+      "title": "Gunga é meu",
+      "ids": [
+        "local-songbook-9448d934d93be365281d",
+        "local-lyrics-99089388c8f44076c1be",
+        "local-compendium-4523fda288933e1e0df3"
+      ],
+      "titles": [
+        "Gunga é meu",
+        "Gunga é meu",
+        "Gunga é meu"
+      ]
+    },
+    {
+      "title": "A maré tá cheia",
+      "ids": [
+        "local-songbook-40cf242a6cc9a28cac9c",
+        "local-ginga-10c3ce47d51e6ae7a450"
+      ],
+      "titles": [
+        "A maré tá cheia",
+        "A maré ta cheia"
+      ]
+    },
+    {
+      "title": "Moleque é tú",
+      "ids": [
+        "local-songbook-2ec531099229f8eb5478",
+        "local-lyrics-759f9932c9c643e3ee72"
+      ],
+      "titles": [
+        "Moleque é tú",
+        "Moleque é tu"
+      ]
+    },
+    {
+      "title": "Onde vai caimã",
+      "ids": [
+        "local-songbook-6c92923f97a72beee442",
+        "local-lyrics-0604b7dd2269ad0d4d6f"
+      ],
+      "titles": [
+        "Onde vai caimã",
+        "Onde vai caima"
+      ]
+    },
+    {
+      "title": "Cajuê",
+      "ids": [
+        "local-songbook-919a654c9f65c6ab5995",
+        "local-compendium-e53e257356ffe14236ec"
+      ],
+      "titles": [
+        "Cajuê",
+        "Cajuê"
+      ]
+    },
+    {
+      "title": "A E I O U",
+      "ids": [
+        "local-songbook-f06aaf9390df6c18c2ef",
+        "local-ginga-012033f80a51a451e2de"
+      ],
+      "titles": [
+        "A E I O U",
+        "A E I O U"
+      ]
+    },
+    {
+      "title": "Chuê chuê chuê chuá",
+      "ids": [
+        "local-basic-c9cc0980b69c85d62b03",
+        "local-lyrics-50b6b38a5a40960e9714",
+        "local-compendium-32fe786d8c2a639a06de"
+      ],
+      "titles": [
+        "Chuê chuê chuê chuá",
+        "chuê chuê chuê chuà",
+        "Chuê chuê chuê chuà"
+      ]
+    },
+    {
+      "title": "La Vai Viola",
+      "ids": [
+        "local-basic-d75bf5d968411bea2715",
+        "local-lyrics-b6973cc33f2124d43014"
+      ],
+      "titles": [
+        "La Vai Viola",
+        "La vai viola"
+      ]
+    },
+    {
+      "title": "É Só Prestar Atenção",
+      "ids": [
+        "local-basic-95fa947dc1b142db3cc6",
+        "local-compendium-e3c3d322b49b68af1d65"
+      ],
+      "titles": [
+        "É Só Prestar Atenção",
+        "É Só Prestar Atenção"
+      ]
+    },
+    {
+      "title": "Oi Sim Sim Sim",
+      "ids": [
+        "local-basic-485cafa80b7bba7ab6ab",
+        "local-ginga-72ca2fd608033d35f4a9",
+        "local-lyrics-b24045e7499ee9fcb025"
+      ],
+      "titles": [
+        "Oi Sim Sim Sim",
+        "Oi, sim, sim, sim",
+        "Oi sim sim sim"
+      ]
+    },
+    {
+      "title": "Iaiaioiô",
+      "ids": [
+        "local-basic-9f92ed3a60af72af89c1",
+        "local-lyrics-d3b8bac03fd111efdc7a",
+        "local-compendium-1732094f917823fefc0d",
+        "local-compendium-49e791e96ab0303c3f54"
+      ],
+      "titles": [
+        "Iaiaioiô",
+        "IAIAIOIO",
+        "Iaiaioio",
+        "Iaiaioio — variante du recueil"
+      ]
+    },
+    {
+      "title": "O que é berimbau ?",
+      "ids": [
+        "local-ginga-616dd8dead7c1887b0c5",
+        "local-compendium-4129a67cf9d01fb73ffb"
+      ],
+      "titles": [
+        "O que é berimbau ?",
+        "O que é berimbau?"
+      ]
+    },
+    {
+      "title": "Abalou capoeira, abalou",
+      "ids": [
+        "local-lyrics-dfad7dd35213f7eb3a88",
+        "local-lyrics-8f2241576abc4a776506",
+        "local-compendium-329f6f6d925d37f8657d"
+      ],
+      "titles": [
+        "Abalou capoeira, abalou",
+        "Abalou capoeira, abalou.",
+        "Abalou capoeira, abalou"
+      ]
+    },
+    {
+      "title": "Ajuda eu berimbau",
+      "ids": [
+        "local-lyrics-8d957ea474e04ab9f432",
+        "local-compendium-87cfe630734f5dcd4bb9"
+      ],
+      "titles": [
+        "Ajuda eu berimbau",
+        "Ajuda eu berimbau"
+      ]
+    },
+    {
+      "title": "ALÔ MARIA",
+      "ids": [
+        "local-lyrics-a249860e09e4252fbb72",
+        "local-compendium-424cf79a2ed8f4711905"
+      ],
+      "titles": [
+        "ALÔ MARIA",
+        "Alô Maria"
+      ]
+    },
+    {
+      "title": "Apanha a laranja no chão, tico tico",
+      "ids": [
+        "local-lyrics-b0cf63fab64ba9b51075",
+        "local-compendium-7f44330876c539ae39ab"
+      ],
+      "titles": [
+        "Apanha a laranja no chão, tico tico",
+        "Apanha a laranja no chão, tico tico"
+      ]
+    },
+    {
+      "title": "Aruanda ê",
+      "ids": [
+        "local-lyrics-32bc05de2db83cb91018",
+        "local-compendium-a32730d42bbc41edcc03"
+      ],
+      "titles": [
+        "Aruanda ê",
+        "Aruanda ê"
+      ]
+    },
+    {
+      "title": "Bahia começa com B",
+      "ids": [
+        "local-lyrics-562553660abd6fdbe4c2",
+        "local-compendium-ce949365a78032bfa365"
+      ],
+      "titles": [
+        "Bahia começa com B",
+        "Bahia começa com B"
+      ]
+    },
+    {
+      "title": "Capoeira De São Salvador",
+      "ids": [
+        "local-lyrics-be4c8b1461fd5b0c104c",
+        "local-compendium-417cfa1e4efb6cfc41ac"
+      ],
+      "titles": [
+        "Capoeira De São Salvador",
+        "Capoeira De São Salvador"
+      ]
+    },
+    {
+      "title": "Capoeira é da nossa cor.",
+      "ids": [
+        "local-lyrics-950af9253fa13fca79cb",
+        "local-compendium-5617edc9936beebc8cc1"
+      ],
+      "titles": [
+        "Capoeira é da nossa cor.",
+        "Capoeira é da nossa cor."
+      ]
+    },
+    {
+      "title": "Cruz-Credo, Ave Maria",
+      "ids": [
+        "local-lyrics-ec31543e106350532559",
+        "local-compendium-37b03fa0f41d6b78b8eb"
+      ],
+      "titles": [
+        "Cruz-Credo, Ave Maria",
+        "Cruz-Credo, Ave Maria"
+      ]
+    },
+    {
+      "title": "E' de manhã, Idalina tà me chamando",
+      "ids": [
+        "local-lyrics-944e26561bca2d2a2f9a",
+        "local-compendium-e8b4881248da0100280b"
+      ],
+      "titles": [
+        "E' de manhã, Idalina tà me chamando",
+        "E' De Manhã, Idalina Tà Me Chamando"
+      ]
+    },
+    {
+      "title": "É legal, é legal",
+      "ids": [
+        "local-lyrics-70e3ec5fd2ae2059a6ba",
+        "local-compendium-b61d51f2cf75ab742061"
+      ],
+      "titles": [
+        "É legal, é legal",
+        "É legal, é legal"
+      ]
+    },
+    {
+      "title": "Ê Paraná",
+      "ids": [
+        "local-lyrics-5d391041082139187284",
+        "local-lyrics-93aadcd41b7ebc234204"
+      ],
+      "titles": [
+        "Ê Paraná",
+        "Ê Paraná."
+      ]
+    },
+    {
+      "title": "Eu sou Angoleiro",
+      "ids": [
+        "local-lyrics-328ee5e241311eae64ce",
+        "local-lyrics-b6f67e5cdc8c672ca388",
+        "local-compendium-3232577ee5ae3127add0"
+      ],
+      "titles": [
+        "Eu sou Angoleiro",
+        "Eu sou angoleiro",
+        "Eu sou angoleiro"
+      ]
+    },
+    {
+      "title": "Eu vi a Cutia com coco no dente",
+      "ids": [
+        "local-lyrics-68e53c1fc0cad4a678eb",
+        "local-compendium-29ee9f56319ab71a8889"
+      ],
+      "titles": [
+        "Eu vi a Cutia com coco no dente",
+        "Eu Vi A Cutia Com Coco No Dente"
+      ]
+    },
+    {
+      "title": "Jogar Capoeira de Angola",
+      "ids": [
+        "local-lyrics-1c0d37f325d55ae81d0f",
+        "local-compendium-9d473020d8ccec4ae877"
+      ],
+      "titles": [
+        "Jogar Capoeira de Angola",
+        "Jogar Capoeira De Angola"
+      ]
+    },
+    {
+      "title": "Lavadeira",
+      "ids": [
+        "local-lyrics-9048e8f1ada1557a7461",
+        "local-compendium-3e4750fdc0b4a36a93e8"
+      ],
+      "titles": [
+        "Lavadeira",
+        "lavadeira"
+      ]
+    },
+    {
+      "title": "Le La Lae Lae La",
+      "ids": [
+        "local-lyrics-603d4d9e99e0099ccb75",
+        "local-compendium-e80943526a307dce7222"
+      ],
+      "titles": [
+        "Le La Lae Lae La",
+        "Le La Lae Lae La"
+      ]
+    },
+    {
+      "title": "Leva Morena me leva",
+      "ids": [
+        "local-lyrics-55333f34166409b11ee9",
+        "local-compendium-0b8c832a8ef176e024bb"
+      ],
+      "titles": [
+        "Leva Morena me leva",
+        "Leva morena me leva"
+      ]
+    },
+    {
+      "title": "Meu berimbau , Instrumento genial",
+      "ids": [
+        "local-lyrics-6d5351f7f24436af1b2e",
+        "local-compendium-dd285c79109faada3d2f"
+      ],
+      "titles": [
+        "Meu berimbau , Instrumento genial",
+        "Meu Berimbau , Instrumento Genial"
+      ]
+    },
+    {
+      "title": "Nhem Nhem Nhem",
+      "ids": [
+        "local-lyrics-dade940b757c2efe0819",
+        "local-compendium-5f67699a81a34a8ccadb"
+      ],
+      "titles": [
+        "Nhem Nhem Nhem",
+        "Nhem Nhem Nhem"
+      ]
+    },
+    {
+      "title": "Olha o Nego Sinhá",
+      "ids": [
+        "local-lyrics-ad1ab48c000bc24905c0",
+        "local-compendium-7df3e8f85b226cefa744"
+      ],
+      "titles": [
+        "Olha o Nego Sinhá",
+        "Olha O Nego sinhà"
+      ]
+    },
+    {
+      "title": "O Me Da Meu Dinheiro",
+      "ids": [
+        "local-lyrics-3568163ed9528b27a342",
+        "local-compendium-6a115153c5e766315cf0"
+      ],
+      "titles": [
+        "O Me Da Meu Dinheiro",
+        "O Me Da Meu Dinheiro"
+      ]
+    },
+    {
+      "title": "Pela Capoeira eu poder jogar",
+      "ids": [
+        "local-lyrics-f393ad6140d6a193a561",
+        "local-lyrics-33efdadbe9d2441b7f3a",
+        "local-compendium-c97bbaef12641ed1bcaa"
+      ],
+      "titles": [
+        "Pela Capoeira eu poder jogar",
+        "Pela capoeira eu poder jogar",
+        "Pela Capoeira Eu Poder Jogar"
+      ]
+    },
+    {
+      "title": "Quem é você",
+      "ids": [
+        "local-lyrics-2182cf0b0762a9694adf",
+        "local-compendium-68331110e0dbbc0a533f"
+      ],
+      "titles": [
+        "Quem é você",
+        "Quem E Voce"
+      ]
+    },
+    {
+      "title": "Tabaréu que vem do sertão",
+      "ids": [
+        "local-lyrics-efcd65ebfcdf2465ad7d",
+        "local-compendium-d560f7e12b73d40b1b0d"
+      ],
+      "titles": [
+        "Tabaréu que vem do sertão",
+        "Tabareu Que Vem Do Sertao"
+      ]
+    },
+    {
+      "title": "Bahia Axé",
+      "ids": [
+        "local-lyrics-43f196dc6e78736d29f2",
+        "local-compendium-5bf1e1b5e1a9de273a2d"
+      ],
+      "titles": [
+        "Bahia Axé",
+        "Bahia Axé"
+      ]
+    },
+    {
+      "title": "Tava lá em casa",
+      "ids": [
+        "local-lyrics-7f69e52ab65577c06589",
+        "local-compendium-c4fd4d373527ab72918b"
+      ],
+      "titles": [
+        "Tava lá em casa",
+        "Tava Lá Em Casa"
+      ]
+    }
+  ],
+  "verification": "Comparaison de toutes les entrées du catalogue, normalisation de la ponctuation et de la casse. Les accents significatifs, l'ordre des paroles et les rôles sont préservés. Trois corrections ciblées sur documents fournis ; pas de validation externe chanson par chanson.",
+  "jatoba": {
+    "present": false,
+    "identifiedTitle": "Jatobá / Jatobá boia na lagoa",
+    "attribution": "Mestre Muito Tempo selon Música de Capoeira (à confirmer)",
+    "source": "https://musicadecapoeira.org/",
+    "otherSources": [
+      "https://www.capoeirabrasilparis.com/chansons-capoeira/jatoba/",
+      "https://viuvacapoeirablog.fr/2022/04/21/jatoba-boia-na-lagoa/"
+    ],
+    "status": "absent des six documents fournis ; réutilisation intégrale non établie, non ajouté"
+  }
+}

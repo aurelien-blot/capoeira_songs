@@ -119,3 +119,7 @@ ordinateur ; sa contribution a été reconstruite à partir du PDF original retr
 ## v0.6.2
 
 Bloc Informations retiré des fiches ; attribution conservée dans les données et les crédits des réglages. Nettoyage des tags « Recueil personnel » et « Recueils personnels », y compris sur les sauvegardes et à l'import. Mémoire de traduction à partir des traductions rédigées existantes et de 29 expressions supplémentaires dans 12 langues ; correspondance sur sections ou lignes complètes uniquement, sans écraser les traductions existantes. Traduction locale facultative des sections manquantes via l'API Translator de Chrome, si disponible, avec cache IndexedDB et indication automatique. Les traductions de tout le corpus ne sont pas préproduites. Aucune traduction anglaise des recueils reprise.
+
+## v0.6.3 — Audit des doublons et des paroles
+
+Audit de 498 entrées, 5 doublons sûrs fusionnés après corrections. Les variantes de même titre ne sont pas supprimées. Les anciennes références sont réassociées aux fiches conservées (favoris, groupes, statut le plus prudent, note mensuelle la plus récente). Les copies éditables sont exclues de la fusion. Trois corrections de formatage documentées : Boa viagem (Cherbourg p. 17), Eu Aprendi Capoeira (Capoeira Lyrics p. 25), Xô xô meu canario (deux recueils). Rapport : `src/generated/audit-report.json`. Jatobá identifié dans des répertoires externes avec une attribution à Mestre Muito Tempo ; non intégré faute de texte fourni ou de droits établis. Vérification externe intégrale du corpus non effectuée.
